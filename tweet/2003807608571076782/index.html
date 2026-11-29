@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>vipli · Tweet 2003807608571076782 | Pucci Archive</title>
+<link rel="canonical" href="https://puccibets.github.io/tweet/2003807608571076782/">
+<link rel="stylesheet" href="/archive_assets/archive.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SocialMediaPosting","identifier":"2003807608571076782","url":"https://puccibets.github.io/tweet/2003807608571076782/","articleBody":"why is scaling attention scores by 1/√d_k so critical for transformers? \n\nok well without this scaling, dot products (q•k) grow unstable as dimension increases. here's a bit of math behind it : \n\nuhhm, now in multi-head attention, each head operates on dimension d_k right (where d_k = embedding_dim / num_heads) so now when you compute q•k right, you're literally summing up d_k multiplication terms:\n\nq•k = q₁k₁ + q₂k₂ + ... + q_d_k × k_d_k\n\nand to think about it, the more terms you add, the larger the final sum can get! think about it - adding 64 numbers vs adding 512 numbers, the second one naturally produces bigger values! \n\nso larger d_k → bigger dot product values → some scores get extremely large → softmax saturates! \n\nand this is the problem, now as \n\nsoftmax(x_i) = e^(x_i)/Σ(e^(x_j)), \n\nwhen any dot product value dominates, it pushes the attention distribution to become nearly one-hot \n\n(e.g., [0,0,1,0,0]).\n\nand that's where the gradient problem kicks in:\n\nsince ∇softmax ∝ p(1-p), we get:\n\nwhen p→1 for the winner token\nwhen p→0 for all others\n\nso now the gradients effectively vanish for all tokens because p(1-p) approaches zero in both cases, it's like saying for the attention, we will only grab the attention for some specific tokens, and what's the point of attention then, that's where dividing by √d_k compensates for this \"adding more terms\" effect as it just keeps the distribution stay \"soft\" enough\n\ncool stuff!","author":{"@type":"Person","name":"vipli","alternateName":"viplismism"},"datePublished":"2025-12-24T12:38:57.485Z","sameAs":"https://x.com/viplismism/status/2003807608571076782/photo/1"}</script>
+
+</head>
+<body>
+<nav aria-label="Archive navigation"><a href="/">Home</a> <a href="/archive/">Browse by month</a> <a href="/search/">Search tweets</a> <a href="/archive/#downloads">Downloads</a></nav>
+<main>
+<h1>vipli · Tweet 2003807608571076782</h1>
+<p><a href="/archive/2025/12.html">December 2025</a></p><article id="capture-tweet_archive%2Fviplismism%2Ftweets%2F2003807608571076782_2025-12-24-12-38-57.000Z%2Ftweet.json"><h2>vipli @viplismism</h2><p class="meta">Published <time datetime="2025-12-24T12:38:57.485Z">2025-12-24 12:38:57 UTC</time> · Captured <time datetime="2025-12-28T18:33:45.039Z">2025-12-28 18:33:45 UTC</time></p><div class="tweet-text">why is scaling attention scores by 1/√d_k so critical for transformers? 
+
+ok well without this scaling, dot products (q•k) grow unstable as dimension increases. here&#x27;s a bit of math behind it : 
+
+uhhm, now in multi-head attention, each head operates on dimension d_k right (where d_k = embedding_dim / num_heads) so now when you compute q•k right, you&#x27;re literally summing up d_k multiplication terms:
+
+q•k = q₁k₁ + q₂k₂ + ... + q_d_k × k_d_k
+
+and to think about it, the more terms you add, the larger the final sum can get! think about it - adding 64 numbers vs adding 512 numbers, the second one naturally produces bigger values! 
+
+so larger d_k → bigger dot product values → some scores get extremely large → softmax saturates! 
+
+and this is the problem, now as 
+
+softmax(x_i) = e^(x_i)/Σ(e^(x_j)), 
+
+when any dot product value dominates, it pushes the attention distribution to become nearly one-hot 
+
+(e.g., [0,0,1,0,0]).
+
+and that&#x27;s where the gradient problem kicks in:
+
+since ∇softmax ∝ p(1-p), we get:
+
+when p→1 for the winner token
+when p→0 for all others
+
+so now the gradients effectively vanish for all tokens because p(1-p) approaches zero in both cases, it&#x27;s like saying for the attention, we will only grab the attention for some specific tokens, and what&#x27;s the point of attention then, that&#x27;s where dividing by √d_k compensates for this &quot;adding more terms&quot; effect as it just keeps the distribution stay &quot;soft&quot; enough
+
+cool stuff!</div><p class="links"><a href="/tweet/2003807608571076782/">Permalink</a> · <a href="https://x.com/viplismism/status/2003807608571076782/photo/1">Original on X</a> · <a href="/tweet_archive/viplismism/tweets/2003807608571076782_2025-12-24-12-38-57.000Z/tweet.json">Source JSON</a> · <a href="/tweet_archive/viplismism/tweets/2003807608571076782_2025-12-24-12-38-57.000Z/media/2003807608571076782_G87w4zBakAE36gK">Media 1</a></p></article>
+</main>
+</body>
+</html>

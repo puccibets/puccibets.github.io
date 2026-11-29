@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andrej Karpathy · Tweet 1998236299862659485 | Pucci Archive</title>
+<link rel="canonical" href="https://puccibets.github.io/tweet/1998236299862659485/">
+<link rel="stylesheet" href="/archive_assets/archive.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SocialMediaPosting","identifier":"1998236299862659485","url":"https://puccibets.github.io/tweet/1998236299862659485/","articleBody":"In today's episode of programming horror...\n\nIn the Python docs of random.seed() def,  we're told\n\"If a is an int, it is used directly.\" [1]\n\nBut if you seed with 3 or -3, you actually get the exact same rng object, producing the same streams. (TIL). In nanochat I was using the sign as a (what I thought was) clever way to get different rng sequences for train/test splits. Hence gnarly bug because now train=test.\n\nI found the CPython code responsible in cpython/Modules/_randommodule.c [2], where on line 321 we see in a comment:\n\n\"This algorithm relies on the number being unsigned. So: if the arg is a PyLong, use its absolute value.\" followed by\n\nn = PyNumber_Absolute(arg);\n\nwhich explicitly calls abs() on your seed to make it positive, discarding the sign bit.\n\nBut this comment is actually wrong/misleading too. Under the hood, Python calls the Mersenne Twister MT19937 algorithm, which in the general case has 19937 (non-zero) bits state. Python takes your int (or other objects) and \"spreads out\" that information across these bits. In principle, the sign bit could have been used to augment the state bits. There is nothing about the algorithm that \"relies on the number being unsigned\". A decision was made to not incorporate the sign bit (which imo was a mistake). One trivial example could have been to map n -> 2*abs(n) + int(n \u003c 0).\n\nFinally this leads us to the contract of Python's random, which is also not fully spelled out in the docs. The contract that is mentioned is that:\n\nsame seed => same sequence.\n\nBut no guarantee is made that different seeds produce different sequences. So in principle, Python makes no promises that e.g. seed(5) and seed(6) are different rng streams. (Though this quite commonly implicitly assumed in many applications.) Indeed, we see that seed(5) and seed(-5) are identical streams. And you should probably not use them to separate your train/test behaviors in machine learning. One of the more amusing programming horror footguns I've encountered recently. We'll see you in the next episode.\n\n[1] https://docs.python.org/3/library/random.html…\n[2] https://github.com/python/cpython/blob/main/Modules/_randommodule.c#L321C13-L321C30…","author":{"@type":"Person","name":"Andrej Karpathy","alternateName":"karpathy"},"datePublished":"2025-12-09T03:40:33.979Z","sameAs":"https://x.com/karpathy/status/1998236299862659485/photo/1"}</script>
+
+</head>
+<body>
+<nav aria-label="Archive navigation"><a href="/">Home</a> <a href="/archive/">Browse by month</a> <a href="/search/">Search tweets</a> <a href="/archive/#downloads">Downloads</a></nav>
+<main>
+<h1>Andrej Karpathy · Tweet 1998236299862659485</h1>
+<p><a href="/archive/2025/12.html">December 2025</a></p><article id="capture-tweet_archive%2Fkarpathy%2Ftweets%2F1998236299862659485_2025-12-09-03-40-33.000Z%2Ftweet.json"><h2>Andrej Karpathy @karpathy</h2><p class="meta">Published <time datetime="2025-12-09T03:40:33.979Z">2025-12-09 03:40:33 UTC</time> · Captured <time datetime="2025-12-10T00:18:52.021Z">2025-12-10 00:18:52 UTC</time></p><div class="tweet-text">In today&#x27;s episode of programming horror...
+
+In the Python docs of random.seed() def,  we&#x27;re told
+&quot;If a is an int, it is used directly.&quot; [1]
+
+But if you seed with 3 or -3, you actually get the exact same rng object, producing the same streams. (TIL). In nanochat I was using the sign as a (what I thought was) clever way to get different rng sequences for train/test splits. Hence gnarly bug because now train=test.
+
+I found the CPython code responsible in cpython/Modules/_randommodule.c [2], where on line 321 we see in a comment:
+
+&quot;This algorithm relies on the number being unsigned. So: if the arg is a PyLong, use its absolute value.&quot; followed by
+
+n = PyNumber_Absolute(arg);
+
+which explicitly calls abs() on your seed to make it positive, discarding the sign bit.
+
+But this comment is actually wrong/misleading too. Under the hood, Python calls the Mersenne Twister MT19937 algorithm, which in the general case has 19937 (non-zero) bits state. Python takes your int (or other objects) and &quot;spreads out&quot; that information across these bits. In principle, the sign bit could have been used to augment the state bits. There is nothing about the algorithm that &quot;relies on the number being unsigned&quot;. A decision was made to not incorporate the sign bit (which imo was a mistake). One trivial example could have been to map n -&gt; 2*abs(n) + int(n &lt; 0).
+
+Finally this leads us to the contract of Python&#x27;s random, which is also not fully spelled out in the docs. The contract that is mentioned is that:
+
+same seed =&gt; same sequence.
+
+But no guarantee is made that different seeds produce different sequences. So in principle, Python makes no promises that e.g. seed(5) and seed(6) are different rng streams. (Though this quite commonly implicitly assumed in many applications.) Indeed, we see that seed(5) and seed(-5) are identical streams. And you should probably not use them to separate your train/test behaviors in machine learning. One of the more amusing programming horror footguns I&#x27;ve encountered recently. We&#x27;ll see you in the next episode.
+
+[1] https://docs.python.org/3/library/random.html…
+[2] https://github.com/python/cpython/blob/main/Modules/_randommodule.c#L321C13-L321C30…</div><p class="links"><a href="/tweet/1998236299862659485/">Permalink</a> · <a href="https://x.com/karpathy/status/1998236299862659485/photo/1">Original on X</a> · <a href="/tweet_archive/karpathy/tweets/1998236299862659485_2025-12-09-03-40-33.000Z/tweet.json">Source JSON</a> · <a href="/tweet_archive/karpathy/tweets/1998236299862659485_2025-12-09-03-40-33.000Z/media/1998236299862659485_G7sc167aMAAuZi5">Media 1</a></p></article>
+</main>
+</body>
+</html>

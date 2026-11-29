@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://puccibets.github.io/sitemap.xml

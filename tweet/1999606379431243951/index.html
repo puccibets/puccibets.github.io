@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brian Zhan · Tweet 1999606379431243951 | Pucci Archive</title>
+<link rel="canonical" href="https://puccibets.github.io/tweet/1999606379431243951/">
+<link rel="stylesheet" href="/archive_assets/archive.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SocialMediaPosting","identifier":"1999606379431243951","url":"https://puccibets.github.io/tweet/1999606379431243951/","articleBody":"Tinker from Thinking Machines being GA is one of the first launches in a while that actually feels like training as a product.\n\nMost hosted fine-tune APIs (OpenAI-style included) are awesome when all you need is a clean SFT run, but the second you want to do anything even slightly spicy: custom curricula, online eval, reward-shaped post-training, RL-ish loops, weird batching/packing tricks: you hit the ceiling fast and end up rebuilding half a training stack. \n\nTinker basically flips that: it hands you a training API with low-level primitives (sample / forward_backward / optim_step / save_state), so you write the loop you actually want, and they take care of the parts that normally turn into a month of infra work (scheduling, scaling, preemptions, failure recovery, the why did this job die at 93% stuff). \n\nIt’s also LoRA-first, which is exactly the right default for customization: you iterate faster, costs stay sane, you can keep multiple variants around without duplicating giant checkpoints, and serving becomes way more practical. I also like that the story isn’t hand-wavy: LoRA really can match full fine-tuning on a lot of post-training datasets when you set it up right, but if you’re trying to cram a massive behavior shift into a small adapter (or your dataset just dwarfs the adapter’s effective capacity), you’ll feel that bottleneck and it won’t magically disappear. \n\nOnly real downside I’m seeing is the small-model floor: if your goal is tiny edge SLMs, this probably isn’t the tool. Still, I’m excited about it. Can’t wait to see what people build.","author":{"@type":"Person","name":"Brian Zhan","alternateName":"brianzhan1"},"datePublished":"2025-12-12T22:24:46.403Z","sameAs":"https://x.com/brianzhan1/status/1999606379431243951"}</script>
+
+</head>
+<body>
+<nav aria-label="Archive navigation"><a href="/">Home</a> <a href="/archive/">Browse by month</a> <a href="/search/">Search tweets</a> <a href="/archive/#downloads">Downloads</a></nav>
+<main>
+<h1>Brian Zhan · Tweet 1999606379431243951</h1>
+<p><a href="/archive/2025/12.html">December 2025</a></p><article id="capture-tweet_archive%2Fbrianzhan1%2Ftweets%2F1999606379431243951_2025-12-12-22-24-46.000Z%2Ftweet.json"><h2>Brian Zhan @brianzhan1</h2><p class="meta">Published <time datetime="2025-12-12T22:24:46.403Z">2025-12-12 22:24:46 UTC</time> · Captured <time datetime="2025-12-13T15:06:03.582Z">2025-12-13 15:06:03 UTC</time></p><div class="tweet-text">Tinker from Thinking Machines being GA is one of the first launches in a while that actually feels like training as a product.
+
+Most hosted fine-tune APIs (OpenAI-style included) are awesome when all you need is a clean SFT run, but the second you want to do anything even slightly spicy: custom curricula, online eval, reward-shaped post-training, RL-ish loops, weird batching/packing tricks: you hit the ceiling fast and end up rebuilding half a training stack. 
+
+Tinker basically flips that: it hands you a training API with low-level primitives (sample / forward_backward / optim_step / save_state), so you write the loop you actually want, and they take care of the parts that normally turn into a month of infra work (scheduling, scaling, preemptions, failure recovery, the why did this job die at 93% stuff). 
+
+It’s also LoRA-first, which is exactly the right default for customization: you iterate faster, costs stay sane, you can keep multiple variants around without duplicating giant checkpoints, and serving becomes way more practical. I also like that the story isn’t hand-wavy: LoRA really can match full fine-tuning on a lot of post-training datasets when you set it up right, but if you’re trying to cram a massive behavior shift into a small adapter (or your dataset just dwarfs the adapter’s effective capacity), you’ll feel that bottleneck and it won’t magically disappear. 
+
+Only real downside I’m seeing is the small-model floor: if your goal is tiny edge SLMs, this probably isn’t the tool. Still, I’m excited about it. Can’t wait to see what people build.</div><p class="links"><a href="/tweet/1999606379431243951/">Permalink</a> · <a href="https://x.com/brianzhan1/status/1999606379431243951">Original on X</a> · <a href="/tweet_archive/brianzhan1/tweets/1999606379431243951_2025-12-12-22-24-46.000Z/tweet.json">Source JSON</a></p></article>
+</main>
+</body>
+</html>

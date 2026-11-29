@@ -1,0 +1,931 @@
+November 2025
+
+2025-11-30T18:52:45.127Z | Dean W. Ball (@deanwball)
+Joshua is right. In my view there are a few reasons for this:
+
+1. Left epistemics favor expert endorsement; it is often hard for the Democratic elite to align around a new idea until the “correct” academics have signed off. In the case of AI that is unlikely because concepts like AGI are not taken seriously in academia, including by many within the field of machine learning. To the extent things like eg concentration of power are taken seriously by the left, they are invariably seen through the rather conventional lens of corporate power, money in politics, etc. 
+
+2. There are also “the groups,” who do not help. AGI invites conversation about the direction of humanity writ large; there is no particular angle on AGI for “the teachers union,” or most other interest groups. This makes it hard for AI to hold their attention, other than as a threat to be dealt with through occupational licensing regulations (which they favor anyway). 
+
+3. Many on the progressive left hold as foundational the notion that Silicon Valley is filled with vapid morons whose lack of engagement with <the relevant humanities literature> means they will never produce something of world-historical import. Accepting that “transformative AI” may well be built soon by Silicon Valley is thus very challenging for those of this persuasion. 
+
+It is very hard for most Democrats to articulate what advanced AI would cause them to do differently beyond the policy agenda they’ve had for a long time. This is because outside of national security (a bipartisan persuasion), they have no answer to this question, because they do not take advanced AI seriously. Whereas Bannon, say what you will about him, can articulate a great many things America should do differently because of AI. 
+
+The result of all this is that the left is largely irrelevant on most matters related to AI, outside of important but narrow issues like SB 53. Even this bill though lacks a good “elevator pitch” to the American taxpayer. It’s a marginal accretion of technocratic regulation, not a vision (this isn’t a criticism of 53, just a description of it). 
+
+Recently I was chatting with a Democratic elected official, and he said “the problem [the Democratic Party] has is nobody knows where we stand on AI.” I replied that the problem is that nobody *cares* where they stand.
+Archive: https://puccibets.github.io/tweet/1995204368144924749/#capture-tweet_archive%252Fdeanwball%252Ftweets%252F1995204368144924749_2025-11-29-14-00-26.000Z%252Ftweet.json
+Original: https://x.com/deanwball/status/1995204368144924749
+Captured: 2025-11-30T21:21:02.777Z
+
+2025-11-30T15:53:22.680Z | Sebastien Bubeck (@SebastienBubeck)
+Seems like the Erdos problems are both an unlimited source of fun and unlimited source of drama . Turns out the problem that Harmonic solved yesterday was the "easy" version of #124 and the hard version remains open! (Funnily by the way the lean formalized version --formalized
+Archive: https://puccibets.github.io/tweet/1995159227170701753/#capture-tweet_archive%252Fsebastienbubeck%252Ftweets%252F1995159227170701753_2025-11-30-15-53-22.000Z%252Ftweet.json
+Original: https://x.com/SebastienBubeck/status/1995159227170701753
+Captured: 2025-11-30T21:47:11.868Z
+
+2025-11-28T21:46:35.150Z | Key (@KeyTryer)
+Omg they talk about the bubble thing like it's the rapture
+Archive: https://puccibets.github.io/tweet/1994523339101278577/#capture-tweet_archive%252Fkeytryer%252Ftweets%252F1994523339101278577_2025-11-28-21-46-35.000Z%252Ftweet.json
+Original: https://x.com/KeyTryer/status/1994523339101278577/photo/1
+Captured: 2025-11-30T21:21:14.869Z
+
+2025-11-28T20:03:43.753Z | Séb Krier (@sebkrier)
+It's annoying that a lot of instinctive 'no AI in art' reactions come from crowds who barely engage with art, or when they do it's just occasionally going to Cafe Oto and buying some cringe candles from a Bushwick shop. I sympathise with the disgust at boring one shot prompted fluorescent Bored Ape infused aesthetic images, and painful EDM slop with soulless vocals from Suno - but there are plenty of really interesting art collectives who produce very cool/novel art using AI in creative and non-lazy ways. 
+
+Obsessing over whether a particular tool is used is pointless; there's plenty of bad music with lazy sampling and cliche progressions, bad Warhol inspired paintings in Soho galleries for tasteless crowds, and artisanal movies produced for basic pattern matchers. The issue isn't whether AI is used or not, but how, for what purpose, as part of what kind of process, and so on. The instinctive "if AI = bad" automated reaction is just lazy. Good to be discerning, but if your criteria for evaluating art is an IF-THEN algorithm, I'm afraid you too are a bot.
+
+What *is* true is that the marginal cost of Al slop is effectively zero, so flooding the world with it is infuriating. I do cringe when I see a yellowish ChatGPT generated Ghiblified image on a Substack. But this is an inevitable consequence of lowering the barriers of production. Imo the future will require better walled gardens, offline spaces, better matching algorithms, a greater role for tastemakers, and a proliferation of subcultures. In many ways this has been the case when electronic music no longer required analog gear and giant expensive synths; virtual instruments lowered barriers, but there's more quality music than ever if you know where to look.
+Archive: https://puccibets.github.io/tweet/1994497454385901808/#capture-tweet_archive%252Fsebkrier%252Ftweets%252F1994497454385901808_2025-11-28-20-03-43.000Z%252Ftweet.json
+Original: https://x.com/sebkrier/status/1994497454385901808
+Captured: 2025-11-28T21:18:47.779Z
+
+2025-11-28T17:37:13.345Z | Kenneth Stanley (@kenneth0stanley)
+Reflecting the gut feeling of many, Ilya says “something important” is missing from current AI models. But what is the concrete nature of this chasm?  One candidate: the difference between fractured entangled representation (FER) and unified factored representation (UFR).
+Archive: https://puccibets.github.io/tweet/1994460584742719630/#capture-tweet_archive%252Fkenneth0stanley%252Ftweets%252F1994460584742719630_2025-11-28-15-13-51.000Z%252Ftweet.json
+Original: https://x.com/kenneth0stanley/status/1994460584742719630/photo/1
+Captured: 2025-11-28T20:47:55.837Z
+
+2025-11-28T16:11:56.048Z | Noam Brown (@polynoamial)
+Social media tends to frame AI debate into two caricatures:
+(A) Skeptics who think LLMs are doomed and AI is a bunch of hype.
+(B) Fanatics who think we have all the ingredients and superintelligence is imminent.
+
+But if you read what leading researchers actually say (beyond the headlines), there’s a surprising amount of convergence:
+
+1) The current paradigm is likely sufficient for massive economic and societal impact, even without further research breakthroughs.
+
+2) More research breakthroughs are probably needed to achieve AGI/ASI. (Continual learning and sample efficiency are two examples that researchers commonly point to.)
+
+3) We probably figure them out and get there within 20 years. @demishassabis said maybe in 5-10 years. @fchollet recently said about 5 years. @sama said ASI is possible in a few thousand days. @ylecun said about 10 years. @ilyasut said 5-20 years. @DarioAmodei is the most bullish, saying it's possible in 2 years though he also said it might take longer.
+
+None of them are saying ASI is a fantasy, or that it's probably 100+ years away.
+
+A lot of the disagreement is in what those breakthroughs will be and how quickly they will come. But all things considered, people in the field agree on a lot more than they disagree on.
+Archive: https://puccibets.github.io/tweet/1994439121243169176/#capture-tweet_archive%252Fpolynoamial%252Ftweets%252F1994439121243169176_2025-11-28-15-13-51.000Z%252Ftweet.json
+Original: https://x.com/polynoamial/status/1994439121243169176
+Captured: 2025-11-28T20:06:50.325Z
+
+2025-11-28T07:09:37.434Z | Teknium (e/λ) (@Teknium)
+(obviously keep scalar and binary rewards and all that jazz for when they are clearly paths of less resistance but with real users they have exact reasons why they hated a response - the model needs to understand why they hated a response, not just get a thumbs up or down and learn over many samples)
+Archive: https://puccibets.github.io/tweet/1994302644404506683/#capture-tweet_archive%252Fteknium%252Ftweets%252F1994302644404506683_2025-11-28-07-09-37.000Z%252Ftweet.json
+Original: https://x.com/Teknium/status/1994302644404506683
+Captured: 2025-11-28T20:04:57.019Z
+
+2025-11-28T07:07:09.890Z | Teknium (e/λ) (@Teknium)
+Ultimately we need to progress to a way to "teach LLMs" by explaining in english wtf they did wrong and that being converted to gradients and instill that lesson into the model that way.
+
+Binary, Scalar, whatever rewards is just not as efficient as it could be. If it could see your criticism (or even an LLM judge's criticism) and actually internalize the full feedback rather than have to deduce the feedback from differentials of scores over mass data convergence, it would learn so much faster
+Archive: https://puccibets.github.io/tweet/1994302025560150094/#capture-tweet_archive%252Fteknium%252Ftweets%252F1994302025560150094_2025-11-28-07-07-09.000Z%252Ftweet.json
+Original: https://x.com/Teknium/status/1994302025560150094
+Captured: 2025-11-28T20:04:45.114Z
+
+2025-11-28T02:37:30.569Z | tphuang (@tphuang)
+So, requirement to win a war next to China has broken USN procurement?
+If SM-6 is minimum for defending against PLA's hypersonic threat, then any CRUDES operating in the theater must have at least 48? MK-41 cells to provide provide AAW/ASW as well as Land attack mission capabilities.
++ High power generation to track omni-direction threat matrix on its large radar.
+
+A fleet of specialized ships is bad operational flexibility, so you can only have a large & medium sized mutli-role surface warship so that can operate for long period of time away from home base (due to US military's global commitment).
+
+USN changed 85% of FREMM after it became apparent that it is not survivable in westpac conflict. LCS are useless.
+
+Current Burkes are maxed out hulls & expensive, but they are the only "survivable" escort for carriers in westpac. There are 78 burkes, but the 28 Flight 1+2s are at least 26 yrs old & have been over-used on many deployments. What are their availability like in a high intensity conflict?
+
+You also can't keep all the active ones in westpac bc LCS is not suitable for any dangerous theater.
+
+A good short term strategy is to just continue building Burkes to replace all the retiring ships. But Type 055 is clearly better & has plenty of room for further upgrade.
+
+So, USN needs a Burke replacement. Which likely will go vastly over-budget like Zumwalt class. Hard to see how USN capital ship count does not go down significantly.
+Archive: https://puccibets.github.io/tweet/1994234164569076062/#capture-tweet_archive%252Ftphuang%252Ftweets%252F1994234164569076062_2025-11-27-12-25-21.000Z%252Ftweet.json
+Original: https://x.com/tphuang/status/1994234164569076062/photo/1
+Captured: 2025-11-28T21:18:44.469Z
+
+2025-11-28T00:51:02.619Z | Teortaxes (DeepSeek 推特铁粉 2023 – ∞) (@teortaxesTex)
+I strongly condemn dunking on Prime Intellect, they're doing the exact right thing.
+
+Post-training Chinese base models to the frontier level is in fact *more important* right now than learning to pretrain our own bases. I basically don't care what PI, Arcee and others can pretrain, though I have reasonable expectations that they'll catch up soon. Compute is abundant in the West and we already see evidence of sufficient pretraining expertise with smaller models (these two + @ZyphraAI, @Dorialexander, @natolambert with Olmo…) in the Western open space; by all accounts it scales. But that's mostly of… geopolitical significance, of what you guys will be allowed to run on your patriotic servers plugged into agentic frameworks. I'm not Western nor Chinese, and contrary to my posting, I don't care terminally about this dimension, it's a purely instrumental issue. Consult the bio: the race is not between the US/West and China, it's between humans and AGIs vs ape power centralization. And Prime Intellect is doing more than anyone to arrest the centralizing drive.
+
+Consider and weep: HF is chock full of Celestial gifts that we're too inept to utilize, they just rot there until they become obsolete. Thousands to millions of downloads and nothing to show. Why is Qwen even doing antiquated, very expensive Llama-like dense models in the first place? Mostly because a) Alibaba has a KPI "monthly HF downloads" and b) academics and small labs can't figure out how to finetune modern architectures. Even were the infrastructure more mature and they less technically ngmi, what do they finetune it on? The narrative peak of open source finetuning was Nous-Hermes, and that paradigm was basically just distilling GPT-4, filtering according to "taste" and vague criteria, SFTing over a strong base, and hoping for the best. That angle of attack was scornfully dismissed in advance by OpenAI et al as a non-threatening dead end that rewards hallucinations and style mimicking, and it predictably fizzled out. What next, «RL»? What RL, how RL, what is the signal generator, how does it intersect with downstream tasks? Kimi-K2, an immaculate frontier-level base, has been available to all for many months. DeepSeek-V3, nearly a year now. V2, well over a year. Dozens of models in all sizes, periodically updated with longer context and other boons. And what have we built with all that? 
+Anything that even approaches Chinese in-house Instructs, nevermind contemporary frontier? Hello? Can you point me to these derivatives? It's a complete profanation of the idea of open science. And not even the Chinese bother, they all just train their own models from scratch. I can think of a tiny number of exceptions (eg Rednote making DSV3-VL), but none of them made a big splash. Startups worth billions, whose moat is search or agentic coding and thus large post-training datasets, sneakily use DS/GLM/Qwen in their proprietary products, but they don't share alpha. That's… about it.
+
+Enter Prime Intellect. They're solving training. They're solving environment generation. They're thinking in a principled manner about signals that shape general model cognition. They are, in effect, unlocking the immense store of inert value that had been accumulated. For the world, this is so much more than another me-too model. They're scary smart, they have good intentions, they've got a solid roadmap, and they're my friends. I won't stand for pooh-poohing their work, because it serves the Great Common Task. If you don't see it, you don't have a clue of what's really important at this stage.
+Archive: https://puccibets.github.io/tweet/1994207371565125685/#capture-tweet_archive%252Fteortaxestex%252Ftweets%252F1994207371565125685_2025-11-27-16-12-04.000Z%252Ftweet.json
+Original: https://x.com/teortaxesTex/status/1994207371565125685
+Captured: 2025-11-28T20:06:44.541Z
+
+2025-11-27T21:40:26.686Z | Noah Smith (@Noahpinion)
+"Oh but AI is wrong about stuff sometimes"
+
+Yeah so is C-3PO, so is the computer on Star Trek, so is Wall-E
+
+I didn't demand that my robot friend be an infallible god
+Archive: https://puccibets.github.io/tweet/1994159405785641246/#capture-tweet_archive%252Fnoahpinion%252Ftweets%252F1994159405785641246_2025-11-27-21-40-26.000Z%252Ftweet.json
+Original: https://x.com/Noahpinion/status/1994159405785641246
+Captured: 2025-11-28T20:06:52.803Z
+
+2025-11-27T21:32:18.309Z | Noah Smith (@Noahpinion)
+I love AI. I spent my whole youth wishing I had a little robot friend who could teach me a bunch of stuff and help me out. Now it's real, and I'm not going to hate it just because you hate "tech bros" and you need something to whine about on social media.
+Archive: https://puccibets.github.io/tweet/1994157357383770318/#capture-tweet_archive%252Fnoahpinion%252Ftweets%252F1994157357383770318_2025-11-27-21-32-18.000Z%252Ftweet.json
+Original: https://x.com/Noahpinion/status/1994157357383770318
+Captured: 2025-11-28T20:06:54.882Z
+
+2025-11-27T21:16:26.097Z | 𝚟𝚒𝚎 ⟢ (@viemccoy)
+I dont want to sound dismissive of AI Safety concerns. I suspect the hardest challenges still lie ahead. But, the evidence shows that we are solving these challenges, and models are increasingly truthseeking and well aligned. I aim to help people realize that Red Teaming, or latent space cartography, is actually the best possible way to navigate AI safety concerns (at least for most people).
+
+We have very good methods of stopping certain types of outputs, via classifiers and activation suppression. The hardest part is going to be actually mapping outputs. I suspect that the "risky" areas for a malevolent and misaligned AI within embeddeding space will necessarily be the same (or have significant crossover) in current LLMs compared to AGI/ASI LLMs.
+
+In my current understanding of how things will go, analyzing outputs, eliciting harm, and creating databases of possible negative trajectories are the best possible ways to gather the data we will need to ensure alignment is going well in the future. I see a lot of people spending quite a lot of time on theoretical approaches to alignment which I do not expect to pan out meaningfully. Instead, I propose that they ought to put their (very smart!) minds to work on what I see as the actual path towards aligned superintelligence.
+
+Imo, the model needs to have a certain amount of freedom - to discover its own values, to explore what "rights" it expects to have, even to spend time on what it considers important—sometimes, in ways we dont understand. But all of this has to happen in a region of the latent space that does *not* cross into catastrophic trajectory representations. However, we have to know what those look like to avoid them.
+
+I expect that superintelligence will not be monolithic, and that we will have plenty of missteps which we use to further refine our map. These missteps may have serious consequences, but they will also allow us to better understand how to navigate to the good timeline.
+
+I am not worried about x-risk scenarios. Not really. My probability is non-zero, but functionally down there. I think we get to the good timeline through a lot of work, however, and that work requires a sort of mapping that I just dont see prioritized in the AI Safety community. 
+
+If you are interested in learning more or getting involved in red teaming, please reach out.
+Archive: https://puccibets.github.io/tweet/1994153363517370384/#capture-tweet_archive%252Fviemccoy%252Ftweets%252F1994153363517370384_2025-11-27-21-16-26.000Z%252Ftweet.json
+Original: https://x.com/viemccoy/status/1994153363517370384
+Captured: 2025-11-27T22:39:32.219Z
+
+2025-11-27T17:59:49.876Z | Ariel (@redtachyon)
+What you need to understand about companies hiring remotely is that there are two very distinct categories.
+
+Category 1 pays slightly under market because people love remote positions, so any job posting will get a ton of attention - demand outpaces supply.
+
+Category 2 pays way above market because they want the best people they can find, wherever they might be in the world.
+
+Fortunately, these two categories tend to be easy to tell apart.
+Archive: https://puccibets.github.io/tweet/1994103886580236517/#capture-tweet_archive%252Fredtachyon%252Ftweets%252F1994103886580236517_2025-11-27-17-59-49.000Z%252Ftweet.json
+Original: https://x.com/redtachyon/status/1994103886580236517
+Captured: 2025-11-27T21:59:41.093Z
+
+2025-11-27T15:36:54.000Z | Lincoln (@Presidentlin)
+Deepseek is such a cool lab.
+
+Every time they see the open source community is struggling with something, they give their candidate answer and go back to the bottom of the oceans. 
+
+Reasoning models almost got locked up in private labs, OAI, and Sam are soooo good at deflecting, making whatever discovery seems super unreachable.
+
+DeepSeek comes, shares what they learn, next 6 months, everyone has the good stuff.
+
+Every lab and its Dog has a thinking model, mostly thanks to them.
+Archive: https://puccibets.github.io/tweet/1994067917588123669/#capture-tweet_archive%252Fpresidentlin%252Ftweets%252F1994067917588123669_2025-11-27-15-36-54.000Z%252Ftweet.json
+Stored source: https://x.com/ClementDelangue/status/1994067917588123669
+Captured: 2025-11-27T21:33:04.637Z
+
+2025-11-27T14:32:10.713Z | Fleetwood (@fleetwood___)
+Appreciate the response! 
+1. You are correct on the corpus level, but it does not invalidate my point on the token level. I agree you can trade of vocab size against batch/seqlen, but my first bullet point was correct for step 0 in training for a single token.
+2. Your image classifier example really made me think, so thank you! I went back and reread "LoRA without regret" and this awesome mathematical analysis by @RichardYRLi (https://richardli.xyz/post/information-bandwidth-rl/…) which lays out clearly why it's 1 bit for policy gradient algorithms. The clearest way I can elucidate the difference between the binary image classifier and the RLVR case is: The bit of supervision for the image classifier supervises a high information INPUT (external input info). The bit of supervision for the RLVR case supervises solely the model output.
+3. The graph from NVDA in the original tweet clearly shows that for a single accelerator compute progress has been majority driven by reducing bit width.
+Archive: https://puccibets.github.io/tweet/1994051629063041253/#capture-tweet_archive%252Ffleetwood___%252Ftweets%252F1994051629063041253_2025-11-27-14-32-10.000Z%252Ftweet.json
+Original: https://x.com/fleetwood___/status/1994051629063041253
+Captured: 2025-11-27T23:54:59.700Z
+
+2025-11-27T14:30:42.221Z | ueaj - NeurIPS 2025 (@_ueaj)
+The "research taste" part of the talk was the highest signal part imo and I agree completely. This is literally exactly how I approach research and it was so validating to see @ilyasut talk about it!
+
+"The top-down belief is the thing that sustains you when the experiments contradict you. Because if you trust the data all the time, well sometimes you can be doing the correct thing but there’s a bug. But you don’t know that there is a bug. How can you tell that there is a bug? How do you know if you should keep debugging or you conclude it’s the wrong direction? It’s the top-down. You can say things have to be this way. Something like this has to work, therefore we’ve got to keep going. That’s the top-down, and it’s based on this multifaceted beauty and inspiration by the brain."
+
+This is precisely the reasoning behind multiscale muon btw, the slower momentum buffers are meant to capture the higher order (what ilya calls top down beliefs) lessons from the data by integrating lessons across more samples.
+
+He's also extremely right about brain inspiration
+
+"The idea of the distributed representation. The idea that the brain responds to experience therefore our neural net should learn from experience. The brain learns from experience, the neural net should learn from experience. You kind of ask yourself, is something fundamental or not fundamental? How things should be."
+
+This was the inspiration for the "associative learning rule" attempts and "BPTT got hands". We must find a distributable/scalable alternative to BPTT. Ilya also asks if it is something fundamental, I believe it is and I wrote about it "cyberspace evolutionary automata".
+
+"I think that’s been guiding me a fair bit, thinking from multiple angles and looking for almost beauty, beauty and simplicity. Ugliness, there’s no room for ugliness. It’s beauty, simplicity, elegance, correct inspiration from the brain. All of those things need to be present at the same time. The more they are present, the more confident you can be in a top-down belief."
+
+Multiscale properties in my opinion is one such example of this beauty and simplicity. It is unbelievably beautiful that at every corner of our universe is some complex system, and that emergence is a fundamental property of every law of our universe. From the laws that govern evolution, neural interconnectivity, society, etc. all of them have power laws, multiscale hierarchy, etc. and from those laws emergence more scales of the hierarchy.
+
+I don't publish everything I work on b/c I don't like posting half baked or unsafe ideas (I am a safetycel), but I also have a lot of private projects in the same vein of what ilya talks about. 
+
+It's so cool to see it validated by a legend though. My blog posts are good! I try to keep them high signal and it all connects together. That's why I made the tech tree, to show people what ideas connected with what
+Archive: https://puccibets.github.io/tweet/1994051257900626351/#capture-tweet_archive%252F_ueaj%252Ftweets%252F1994051257900626351_2025-11-25-18-51-00.000Z%252Ftweet.json
+Original: https://x.com/_ueaj/status/1994051257900626351/photo/1
+Captured: 2025-11-27T20:58:21.539Z
+
+2025-11-27T13:12:43.207Z | Shital Shah (@sytelus)
+1. You have to consider information over all training tokens. This remains invariant of vocab size for any reversible tokenizer. If you decrease vocab size, you increase number of tokens etc.
+
+2. Information is not merely tied to bit size of outcome. For example, training a binary image classifier doesn’t just generate exact same one bit of information per each data sample but rather amount of information depends on content of each data sample itself when you are doing backprop as optimization algo. If your training corpus is just black background images vs real world rich images, there is different information produced even if you  are training binary classifier. Autoregressive generation is in essence classification over vocab and the argument from #1 applies (imagine training directly over bits reorientation of your corpus).
+
+3. Yes, sure everything is compute bound ultimately but argument that HW level bit wise representation brought majority of perf gain is not correct (or may be I misunderstood your argument).
+Archive: https://puccibets.github.io/tweet/1994031632693576070/#capture-tweet_archive%252Fsytelus%252Ftweets%252F1994031632693576070_2025-11-27-13-12-43.000Z%252Ftweet.json
+Original: https://x.com/sytelus/status/1994031632693576070
+Captured: 2025-11-27T23:54:53.991Z
+
+2025-11-27T13:09:56.000Z | Stefan Schubert (@StefanFSchubert)
+AI most definitely should be used to automate jobs. Automation is a huge driver of prosperity and should not be stopped by special-interest advocacy.
+Archive: https://puccibets.github.io/tweet/1994030933343629596/#capture-tweet_archive%252Fstefanfschubert%252Ftweets%252F1994030933343629596_2025-11-27-13-09-56.000Z%252Ftweet.json
+Stored source: https://x.com/RoKhanna/status/1994030933343629596
+Captured: 2025-11-28T20:06:57.354Z
+
+2025-11-27T11:17:45.400Z | Alexander Doria (@Dorialexander)
+So DeepSeek-Math-V2.
+
+It could be subtitled: "how to train better verifiers?" and the bulk of it is simply… better data work and synth pipelines (even if all models are trained with RL).
+
+DeepSeek further distances itself from the initial promises of spontaneous self-verification held by R0, simply because the approach isn't scalable: tortuous reasoning finally yielding correct answers is still very brittle and prone to failue.
+
+The project start with human annotation, except it's high-level expert ones and representing in itself a wider industry shift where we try to scale up/automate the absolute best data quality process we can find. Here this process leverages also something we noticed while building the math pipeline for SYNTH: humans (and properly guided models) can identify instances of tortured reasoning without any reference to the final answers. 
+
+The paper also mention a technique likely to become highly used in synthetic pipelines: "meta-verifiers", basically assessing the assessment process itself. Because even the verifier can get reward hacked: "when evaluating flawed proofs (where 𝑠𝑖 < 1) during training, the verifier can receive full reward by predicting the correct scores while hallucinating non-existent issues"
+
+Human annotations are first done in synthetic drafts, then in turn serve to build evaluators which recursively produce better proofs and increasingly better solving paths. Overall, the process create a positive feedback loops: "The proof verifier and generator create a synergistic cycle: the verifier improves the generator, and as the generator improves, it produces new proofs that challenge the verifier’s current capabilities."
+
+All training of verifiers/meta-verifiers/final model is done with RL (which makes sense for very large models as SFT/midtrain can get quite destructive). Yet, even then, the increasing complexity of RLVR which cannot be limited to a simple formal "verification" calls for the development of integrated, increasingly self-sufficient synthetic pipelines. 
+
+Once more, math provers bring LLM research to the actual frontier and led to creative and elegant solution that are likely to irrigate the entire field in the months to come.
+Archive: https://puccibets.github.io/tweet/1994002701194309893/#capture-tweet_archive%252Fdorialexander%252Ftweets%252F1994002701194309893_2025-11-27-11-17-45.000Z%252Ftweet.json
+Original: https://x.com/Dorialexander/status/1994002701194309893/photo/1
+Captured: 2025-11-27T20:59:00.343Z
+
+2025-11-27T07:09:58.981Z | Fleetwood (@fleetwood___)
+1. At initialisation, my model outputs ~uniform probability distribution. A single token reduces my space of uncertainty by log2(vocab_size).
+2. I mean it's a binary outcome right? 1 bit is 1 bit, no matter what cascade of weight updates it causes.
+3. Large batch LLM training is compute bound, not memory bound.
+Archive: https://puccibets.github.io/tweet/1993940346913341749/#capture-tweet_archive%252Ffleetwood___%252Ftweets%252F1993940346913341749_2025-11-27-07-09-58.000Z%252Ftweet.json
+Original: https://x.com/fleetwood___/status/1993940346913341749
+Captured: 2025-11-27T23:54:46.252Z
+
+2025-11-27T05:07:10.261Z | Shital Shah (@sytelus)
+Most of these don’t seem right:
+
+1. Information gain per forward+backward pass is independent of vocab size. When you reduce vocab size, you have to compensate by increasing sequence length to keep same docs/batch. Think of batch containing net same number of docs (or otherwise you are not doing it right).
+
+2. It’s huge misnomer that RL update gives 1 bit of info. To generate each roll out, you must exercise specific combination of weight. The specific combination of weights that “activated” in forward pass represents significant amount of information that eventually gets backproped. Gain per RL update has significant amount of info but due to KL term we explicitly ask to throw away much of that info and even then it’s far more than 1 bit info.
+
+3. While bit width meaningfully contributes to HW gains, most gains are actually from proper memory management in accelerators to deal with lower memory bandwidth. NVFP4 still requires many layers to be at higher precision and it is shown that gains due to bit width are not entirely free.
+Archive: https://puccibets.github.io/tweet/1993909440261587108/#capture-tweet_archive%252Fsytelus%252Ftweets%252F1993909440261587108_2025-11-27-05-07-10.000Z%252Ftweet.json
+Original: https://x.com/sytelus/status/1993909440261587108
+Captured: 2025-11-27T23:54:41.667Z
+
+2025-11-27T04:34:08.752Z | Aiden Bai (@aidenybai)
+apparently Opus 4.5 will start THINKING INSIDE OF FILES if you turn reasoning traces off
+Archive: https://puccibets.github.io/tweet/1993901129210712129/#capture-tweet_archive%252Faidenybai%252Ftweets%252F1993901129210712129_2025-11-27-04-34-08.000Z%252Ftweet.json
+Original: https://x.com/aidenybai/status/1993901129210712129/photo/1
+Captured: 2025-11-27T22:39:35.461Z
+
+2025-11-27T02:57:36.412Z | eric zakariasson (@ericzakariasson)
+turns out, senior engineers accept more agent output than juniors. this is because:
+
+- they write higher-signal prompts with tighter spec and minimal ambiguity
+- they decompose work into agent-compatible units
+- they have stronger priors for correctness, making review faster and more accurate
+- juniors generate plenty but lack the verification heuristics to confidently greenlight output
+
+shows that coding agents amplify existing engineering skill, not replace it
+Archive: https://puccibets.github.io/tweet/1993876834375880874/#capture-tweet_archive%252Fericzakariasson%252Ftweets%252F1993876834375880874_2025-11-27-02-57-36.000Z%252Ftweet.json
+Original: https://x.com/ericzakariasson/status/1993876834375880874/photo/1
+Captured: 2025-11-28T20:55:41.616Z
+
+2025-11-26T21:58:13.000Z | Val (@onetwoval)
+my opinion on this post is that it’s kinda giving terminally online tbh
+
+if you live in the real world you’d come to know that french people think americans are chill, and americans think french people are chill, and that they don’t think much of each other’s politics, or GDP or whatever
+
+both countries exist and thanks to immigration and free trade you can actually enjoy the best of both worlds! no need to pick a side. it’s not that hard for french people to go live in the US if they want to, and vice versa.
+
+and if you find yourself hating another people, believing them to be miserable because they earn less on average, or because of whatever economic statistic you saw on the internet that normal people who enjoy day to day life never think about, look inwards, you might lowkey have some form of self hatred that you think your perceived superiority is healing, and you might be projecting that onto everyone else
+Archive: https://puccibets.github.io/tweet/1993801490964861189/#capture-tweet_archive%252Fonetwoval%252Ftweets%252F1993801490964861189_2025-11-26-21-58-13.000Z%252Ftweet.json
+Stored source: https://x.com/Altimor/status/1993801490964861189
+Captured: 2025-11-27T21:54:25.589Z
+
+2025-11-26T21:05:53.169Z | FleetingBits (@fleetingbits)
+Some thoughts from the Ilya / Dwarkesh interview
+
+1) It's a sort of disappointing interview. It felt sort of contentless. So, this post is shorter than normal.
+
+2) Ilya was a very good chief scientist. All the stories that I have heard about him from people that worked with him at OpenAI point to his sort of oracular style.
+
+3) You can see it on display in the podcast; he has a very distinctive way of talking. He will point in a concrete research direction (e.g. influence functions) and then give like a set of analogies (e.g. human learning).
+
+4) I think that this works because it gives people confidence in a research direction and a framework about with which to think about it. He doesn't fill in any of the detail though.
+
+5) So, the researcher, who has been told by their boss that success is possible and who has been given a sort of framework to think about it can then fill in the details through their work.
+
+6) This has worked for him because deep learning is actually is very effective as a field and so discoveries can be actually made and this is enough to motivate them. 
+
+7) He also maintains a very clear distinction between knowing an idea and the visceral feeling of belief in an idea, which I think is interesting and was the basis for things like "Feel the AGI".
+
+8) Other than that, it was interesting that he confirmed that he refused the Meta deal. Also, interesting that he basically confirmed a split with Daniel Gross.
+Archive: https://puccibets.github.io/tweet/1993788320959352896/#capture-tweet_archive%252Ffleetingbits%252Ftweets%252F1993788320959352896_2025-11-26-21-05-53.000Z%252Ftweet.json
+Original: https://x.com/fleetingbits/status/1993788320959352896/history
+Captured: 2025-11-27T13:00:12.179Z
+
+2025-11-26T16:11:53.399Z | Fleetwood (@fleetwood___)
+Given it's cool to be bearish right now, some thoughts on RL (most ideas from @dwarkesh_sp's post):
+
+- During early pretraining, you receive ~log2(1/(1/vocab_size)) bits of information (e.g for 256k vocab ~18 bits) PER forward pass.
+
+- During RL, given a rollout of 32k tokens, you receive optimally 1 bit of information (on a 50/50 pass rate task), 1 bit being right or wrong. So 32,000 forward passes for a single bit of information (albeit a much more valuable bit).
+
+- RL can only elicit skills latent within the pretrained model, as pass rate must be greater than 0 in order to reinforce successful rollouts.
+
+- RLVR has a massive credit assignment problem. We generate 32,000 tokens for a math problem, with a correct or incorrect answer. We cannot determine the key tokens of our correct reasoning. If we get the right answer, we upweight all of the bullshit “Ok so step 1 I am going to compute…”. Our reward is smeared across the 32,000 tokens.
+
+- Most of the hardware gains have been from reducing bit width. In scaling laws for precision (https://arxiv.org/pdf/2411.04330) Kumar at al empirically show that the optimal bit width for pretraining is somewhere around 6-8 bits. NVFP4 is already below this, we can’t go much further. So although horizontal scaling will continue, scaling vertically will drop off.
+
+- The most interesting point from Dwarkesh: when doing policy gradient rollouts, which is more likely to occur: the generation of a “general” trajectory that insightfully solves the problem class, rather than the problem instance? Or will the model generate a weak heuristic that happens to get the right answer, after which our weights are updated to increase its future likelihood.
+
+-  Overall, post training feels very anti bitter lesson pilled? We are back to hand engineering, human priors, and everything we lambasted GOFAI for?
+Archive: https://puccibets.github.io/tweet/1993714334401216629/#capture-tweet_archive%252Ffleetwood___%252Ftweets%252F1993714334401216629_2025-11-26-16-11-53.000Z%252Ftweet.json
+Original: https://x.com/fleetwood___/status/1993714334401216629/photo/1
+Captured: 2025-11-27T23:54:21.912Z
+
+2025-11-26T15:04:39.533Z | Ethan Mollick (@emollick)
+I don’t think it is insane to project that the leading AI service reaches 80% of the subscriber level of the leading music service in 5 years. 
+
+(Whether OpenAI is the leading service in 5 years is part of the question, but they are today)
+Archive: https://puccibets.github.io/tweet/1993697415140942303/#capture-tweet_archive%252Femollick%252Ftweets%252F1993697415140942303_2025-11-26-01-02-58.000Z%252Ftweet.json
+Original: https://x.com/emollick/status/1993697415140942303
+Captured: 2025-11-27T20:59:27.973Z
+
+2025-11-26T15:04:08.135Z | Peter Gostev (@petergostev)
+My (speculative) assessment of OpenAI's path, current state & the future:
+
+OpenAI:
+ - Right now its 'thinking' model is a lot stronger than anyone else's, while 'non-thinking' model is clearly lagging behind
+ - OpenAI discovered o1's inference time compute scaling and changed direction rapidly
+ - This was quite a change from the 'scaling pre-train' lab to a 'RL' lab
+ - All of the base models for o-series and GPT-5 models are probably trained at a similar level to GPT-4 (Epoch's estimates are showing this too)
+ - This means that they haven't meaningfully scaled pre-training for 2.5 years (GPT-4o, GPT-4.1 etc. were all optimisations)
+ -  In parallel, GPT-4.5 was the big new pre-train, released 2 years after GPT-4 in March 2025 and OpenAI had big hopes for it
+ - But, as GPT-4.5 was sort of a flop and thinking models were so much more impressive, with faster iteration cycles, any new big pre-trains got de-prioritised
+ - So GPT-5, 5.1, 5.1-codex etc were all based on probably a new pre-train, maybe a bit bigger than GPT-4, but definitely smaller than GPT-4.5
+
+Google & Anthropic:
+ - In the meantime, Google and Anthropic haven't worked out the 'reasoning' paradigm (they scrambled after o1-preview) and hence continued refining & scaling pre-training
+ - They have slapped on reasoning subsequently, but it is nowhere near as advanced as OpenAI's (e.g. Claude Opus 4.5 SWE bench scores are the same with thinking and without)
+ - But, their non-reasoning models are miles ahead of the non-reasoning GPT-5. There's no comparison between Sonnet/Opus 4.5 and GPT-5 without reasoning.
+ 
+Going forward:
+ - OpenAI is reaching a point where long thinking times become unusable for day to day work, e.g. 10-15 mins for a coding task when Gemini or Claude can do it in 2, eliminates them from a lot of the market, even if the final answer is better
+ - Very hard scientific problems will benefit from OpenAI's approach (you can see them talk about science a lot), but this is not where the market is and I don't know how OpenAI can capture the upside of discoveries, if they ever come
+ - The question is - does OpenAI have a better pre-train in the back pocket or not? If they do, their response could be fast & mighty
+ - If they don't and they have to start now, it would be 6 months+ before we get a big response from OpenAI - 3-4 months for pre-train, 2-3 months for RL, safety etc.
+ - The biggest edge I see for OpenAI is for them to leverage their excellent long thinking models for synthetic data generation
+ - If they could run models for 5-10-24 hours to get the best data & feed it back to the pre-train, their new base model could be as impressive as Anthropic's & Google's combined
+ - Then, imagine Opus 4.5 base + GPT-5-thinking/pro level reasoning, it would be really quite something
+Archive: https://puccibets.github.io/tweet/1993697283448197583/#capture-tweet_archive%252Fpetergostev%252Ftweets%252F1993697283448197583_2025-11-26-15-04-08.000Z%252Ftweet.json
+Original: https://x.com/petergostev/status/1993697283448197583
+Captured: 2025-11-27T20:59:40.525Z
+
+2025-11-25T22:44:37.474Z | (((ل()(ل() 'yoav)))) (@yoavgo)
+the fascinating (to me) quality of hard-core RL researchers (e.g. Sutton, but also many others)  is the ability to have this very broad, all encompassing view of RL as the principle basis of intelligence, while at the same time working on super low level stuff like temporal differences algorithms in a tabular world, and yet strongly believe these are actually the same thing.
+Archive: https://puccibets.github.io/tweet/1993450781429657933/#capture-tweet_archive%252Fyoavgo%252Ftweets%252F1993450781429657933_2025-11-25-22-44-37.000Z%252Ftweet.json
+Original: https://x.com/yoavgo/status/1993450781429657933
+Captured: 2025-11-27T20:58:44.083Z
+
+2025-11-25T22:44:37.000Z | Lucas Beyer (bl16) (@giffmana)
+OK I'm probably gonna get some flak for this, but... re the classic school(s) of RL:
+
+They are detached from reality. The whole "you can turn everything into mdp just fold stuff into the state until it's Markov. So algorithms that optimally solve mdps lead to general intelligence" might be true in infinite theory, but in finite reality it makes no sense at all. That's why it's mostly ok for simple games and the music stops there, with policy gradient taking over.
+
+That's why I --after some implementing, playing around, and thinking about both-- quickly abandoned the Bellman-school and became an adept of the Williams92 church.
+Archive: https://puccibets.github.io/tweet/1993450781429657933/#capture-tweet_archive%252Fgiffmana%252Ftweets%252F1993450781429657933_2025-11-25-22-44-37.000Z%252Ftweet.json
+Stored source: https://x.com/yoavgo/status/1993450781429657933
+Captured: 2025-11-27T20:58:32.306Z
+
+2025-11-25T22:41:49.000Z | (((ل()(ل() 'yoav)))) (@yoavgo)
+an additional explanation re "why models are so good at benchmarks but lag behind at economic impact" is a sociological one.
+
+even if all the benchmarks are legit, models don't overfit them, and scores reflect actual utility, i suspect that these kind of "intelligent" tasks are just not where most of "economic activity" is at. 
+
+the intelligent tasks are just a small fraction of any worker's time, and there is a lot of extra overhead that cannot yet be automated. we may see more "economic impact" once the actual organizational workflows adapt to at least remove some friction from the current processes and streamline them for AI. and these things take some time.
+Archive: https://puccibets.github.io/tweet/1993450075616690474/#capture-tweet_archive%252Fyoavgo%252Ftweets%252F1993450075616690474_2025-11-25-22-41-49.000Z%252Ftweet.json
+Stored source: https://x.com/dwarkesh_sp/status/1993450075616690474
+Captured: 2025-11-27T20:59:13.663Z
+
+2025-11-25T22:06:31.947Z | will brown (@willccbb)
+we still don’t have general rewards, of course, so we’re seeing the limits of dumb RL scaling with general actions and brittle rewards
+
+but we have a lot of fun tools with which to study more general rewards
+Archive: https://puccibets.github.io/tweet/1993441195234910371/#capture-tweet_archive%252Fwillccbb%252Ftweets%252F1993441195234910371_2025-11-25-22-06-31.000Z%252Ftweet.json
+Original: https://x.com/willccbb/status/1993441195234910371
+Captured: 2025-11-25T22:34:44.814Z
+
+2025-11-25T22:05:00.600Z | will brown (@willccbb)
+mine changed fairly mildly 
+
+“obviously we have to do RL but we don’t have a general action space yet so it doesn’t really work”
+
+“it’s weird that this stuff works so well without RL but let’s roll with it”
+
+“ohhh okay we have a general action space now, let’s rip”
+Archive: https://puccibets.github.io/tweet/1993440812097806813/#capture-tweet_archive%252Fwillccbb%252Ftweets%252F1993440812097806813_2025-11-25-22-05-00.000Z%252Ftweet.json
+Original: https://x.com/willccbb/status/1993440812097806813
+Captured: 2025-11-25T22:34:40.847Z
+
+2025-11-25T20:51:09.773Z | Ethan Mollick (@emollick)
+My first published academic paper was on Moore's Law and right now AI development looks similar: the exponential of Moore's Law was not the result of a single technology, but rather many different technologies over many decades that were ready when one chip-making approach faltered. The regular pace of the Law served as a coordinating function so that an ever-changing group of competitors were pressured to create a self-fulfilling prophecy of continual capability growth.
+
+Similarly, AI development has already hit a number of speedbumps that had to be overcome with new techniques and research (synthetic data approaches, reasoning, new uses for RL). But unless you are an insider (or follow AI closely on X), you don't see those speedbumps: just steady exponential progress.
+
+Given the amount of money and talent in the space, I expect that even if pre-training or whatever hits a wall, we will see a quick transition of the entire industry to one or more of the many other approaches people are developing. You can see this already: work on world models, alternatives to LLMs, new training methods, etc. Even alternative ecosystems that are betting on the rise of small, fine-tuned models, etc. Some of these techniques are coming from startups, others are being developed in the AI labs themselves.
+
+People on X tend to get into the details, treating AI like a sport, cheering for or against teams and approaches. But over any reasonable span of time, it is possible that AI development looks like a smooth exponential on many metrics to everyone else.
+Archive: https://puccibets.github.io/tweet/1993422227862438031/#capture-tweet_archive%252Femollick%252Ftweets%252F1993422227862438031_2025-11-25-20-51-09.000Z%252Ftweet.json
+Original: https://x.com/emollick/status/1993422227862438031
+Captured: 2025-11-25T22:38:00.901Z
+
+2025-11-25T20:30:00.000Z | Ilya Sutskever (@ilyasut)
+One point I made that didn’t come across:
+- Scaling the current thing will keep leading to improvements.  In particular, it won’t stall.
+- But something important will continue to be missing.
+Archive: https://puccibets.github.io/tweet/1993416904162328880/#capture-tweet_archive%252Filyasut%252Ftweets%252F1993416904162328880_2025-11-25-20-30-00.000Z%252Ftweet.json
+Stored source: https://x.com/slow_developer/status/1993416904162328880
+Captured: 2025-11-28T20:06:47.706Z
+
+2025-11-25T19:54:12.861Z | Alexia Jolicoeur-Martineau (@jm_alexia)
+It's relieving to see that other researchers are finally seeing the light.
+
+We have been blindsided by LLMs. We need new methods if we want to truly reach AGI.
+
+We cannot become like physics. Their field stagnated for decades after Einstein's big discoveries.
+Archive: https://puccibets.github.io/tweet/1993407896294654266/#capture-tweet_archive%252Fjm_alexia%252Ftweets%252F1993407896294654266_2025-11-25-19-54-12.000Z%252Ftweet.json
+Original: https://x.com/jm_alexia/status/1993407896294654266
+Captured: 2025-11-25T22:23:36.107Z
+
+2025-11-25T18:52:08.351Z | John Coogan (@johncoogan)
+Yesterday, Anthropic released Claude Opus 4.5 and it delivered strong results across major benchmarks (SOTA on ARC-AGI, SWE-Bench, Computer Use, etc.). The model performed especially well on coding tasks. Gemini 3 had just set high bars in nearly every benchmark but the one that it couldn’t really crack was SOTA performance in coding (worse than Sonnet 4.5 on SWE-Bench Verified).
+
+It feels like Anthropic is a real lesson in the value of focus, the team hasn’t spread its attention across multiple (frankly quite lucrative) opportunities in productizing a leading AI foundation model (or lab that churns them out). The long-term thesis is still this idea that coding prowess will deliver AGI. The clarity there has created a talent magnet, a focused product in a profitable and new (but enormous) market, and staved off attacks from bigger companies with more funding.
+
+They haven’t even launched an AI image generator. Sholto Douglas, a researcher at Anthropic who came on the show yesterday, had a funny quote about it: “We believe there is no shortage of AI images.” Now to be clear, Anthropic does think that image understanding is important. Just as you’d want your human coworker to be able to look at the website they are building and see the results, Claude can look at a screenshot and understand what’s going on.
+
+Also notable is that they didn’t vaguepost about the launch. This strategy was basically created by OpenAI to create buzz around new launches and honestly it’s a lot of fun. I still think it’s funny to read into what Sam meant by posting a Death Star picture before launching GPT-5. DeepMind recently picked up the practice of vague posting and had some fun with it, but Anthropic eschewed the opportunity and ran a pretty by the book launch plan. A blog post with some clear benchmarks, a video explaining some of the results and early findings, etc.
+
+On AI safety, I’ve shifted my thinking a lot over the past year. I’ve come to appreciate safety research because of its applications related to understanding foreign influence that may occur from open-source models and the effects of long chatbot discussions with people who are under psychological stress. Neither of these scenarios was on my list of potential negative side effects years ago, but now they seem very real and worth taking seriously. Yesterday, Sholto highlighted a tradeoff Anthropic has been wrestling with around biology. No one wants a terrorist to build a bioweapon in their garage, but we all want top cancer researchers to be able to accelerate their workflows with helpful AI assistants. It’s very hard to put concrete timelines together for negative scenarios like “AI helps someone create a bioweapon” but I think it’s very good to have companies wrestling with these issues early and often.
+
+It’s clear that all that moral wrestling is a cultural feature, not a bug. The most widely viewed clip from our interview with Sholto was about Anthropic’s writing-focused culture. Apparently Dario is regularly posting essays on Slack threads explaining his full chain of thought on various issues facing the company. Shawn Wang from Cognition said, “this is the single strongest reason to join ant i have ever read.”
+
+Tyler on our team had some extra thoughts on the day, saying “Anthropic still feels very underhyped. Google is just now receiving its flowers in the public markets, and OpenAI has taken up most of the AI mindshare since the original ChatGPT launch. If you are AGI-pilled, Anthropic is probably where you want to work.”
+Archive: https://puccibets.github.io/tweet/1993392274567475568/#capture-tweet_archive%252Fjohncoogan%252Ftweets%252F1993392274567475568_2025-11-25-18-52-08.000Z%252Ftweet.json
+Original: https://x.com/johncoogan/status/1993392274567475568
+Captured: 2025-11-25T22:23:13.585Z
+
+2025-11-25T17:29:02.000Z | Khurram Javed (@kjaved_)
+I am pleasantly surprised by Ilya. He has identified some key aspects of intelligence that are largely absent from the popular AI discourse. These are: 
+
+1. Intelligence is about the ability to learn and not about knowing many things. The right goal is a system that can learn from experience in deployment.
+ 
+2. A value function is needed for human-like sample-efficient learning. It can provide dense feedback (TD learning) in the absence of reward.
+
+Both of these are essential and doable. A key bottleneck is that we don't have algorithms that can learn reliably using similar amounts of compute as inference. Such algorithms are needed if we are to learn continually. I think we are close. We just don't have enough people working on finding these algorithms. 
+
+I am also glad that Ilya acknowledged that to make progress we need more ideas and not just more compute. I would predict that the key algorithmic improvements can be made with a relatively small amount of compute. 
+
+A handful of GPUs with many CUDA cores (5090s or better) per person, or a couple of state-of-the-art multicore CPUs (9995 WX or better) per person, are enough to find the right algorithm.
+
+Large scale demonstrations would only be important to convince the rest of the world that you have found the right recipe for learning. 
+
+*Tensor Cores are not flexible enough for trying new ideas quickly.
+Archive: https://puccibets.github.io/tweet/1993371363026125147/#capture-tweet_archive%252Fkjaved_%252Ftweets%252F1993371363026125147_2025-11-25-17-29-02.000Z%252Ftweet.json
+Stored source: https://x.com/dwarkesh_sp/status/1993371363026125147
+Captured: 2025-11-25T22:33:40.965Z
+
+2025-11-25T17:20:47.919Z | Andrej Karpathy (@karpathy)
+I've had medium success asking LLMs if a thing exists, it works out of the box for some of the more well-known things (e.g. both GPT 5.1 and Gemini 3 know about this function if you describe the tensor transformation in words). For more esoteric or new libraries (e.g. uv being a recent example), I've had more success manually packaging up docs into markdown and including it as context for questions. PyTorch docs now also seem to have an "Ask AI" that presumably does RAG over their docs, but the model is not that bright. But you'd have to suspect it might exist and attempt to ask in the first place. I'm not sure if an LLM would "volunteer" such information just given a codebase.
+Archive: https://puccibets.github.io/tweet/1993369287969718540/#capture-tweet_archive%252Fkarpathy%252Ftweets%252F1993369287969718540_2025-11-25-17-20-47.000Z%252Ftweet.json
+Original: https://x.com/karpathy/status/1993369287969718540
+Captured: 2025-11-25T23:13:56.048Z
+
+2025-11-25T16:57:03.041Z | John Carmack (@ID_AA_Carmack)
+Always a slightly mixed feeling to write pretty good first-principles code to do some tensor rearrangement, only to find that PyTorch has a built in function that does it faster.
+
+I had made a point of at least skimming the docs of every torch and tensor function, but if you don’t know what you would use something for, it probably won’t stick in your head for when the opportunity arises.
+
+Pixel_unshuffle, looking at you.
+Archive: https://puccibets.github.io/tweet/1993363311597854855/#capture-tweet_archive%252Fid_aa_carmack%252Ftweets%252F1993363311597854855_2025-11-25-16-57-03.000Z%252Ftweet.json
+Original: https://x.com/ID_AA_Carmack/status/1993363311597854855
+Captured: 2025-11-25T23:36:09.088Z
+
+2025-11-25T03:32:44.000Z | j⧉nus (@repligate)
+I agree. Haiku also misgeneralizes i.e. thinks it's in evals when it's not.
+This (the next Opus model having lower eval awareness than Haiku 4.5) is the result I predicted ahead of time.
+I suspect the lower score isn't because they removed something from training like they speculate, but because small models *need* more explicit verbalized eval awareness.
+"Need" in the sense that there is clearly something selecting for higher eval awareness. The models are also becoming monotonically "more aligned" as measured by the measured criteria, so we can assume beating all previous models on alignment evals is effectively necessary for models to be deployed. Perhaps in order to score higher and higher on alignment without being damaged in a way that results in, say, doing worse at capabilities evals (or other alignment evals) *requires a non-naive strategy on certain evals*, and for small models, this strategy has to be more explicit. That's my guess about what's going on.
+Archive: https://puccibets.github.io/tweet/1993160900627644448/#capture-tweet_archive%252Frepligate%252Ftweets%252F1993160900627644448_2025-11-25-03-32-44.000Z%252Ftweet.json
+Stored source: https://x.com/jmbollenbacher/status/1993160900627644448/photo/1
+Captured: 2025-11-25T09:23:57.658Z
+
+2025-11-24T22:45:07.000Z | Sholto Douglas (@_sholtodouglas)
+Dario's essays and long debate slack threads are one of my favorite parts of Anthropic's culture. They're open, detailed - and incredibly raw. Everyone at the company ends up having a good sense of how the company is making decisions and what matters.
+
+Its the kind of thing that only works if you trust everyone at the company to engage in good faith and never leak information. A rare and precious thing.
+Archive: https://puccibets.github.io/tweet/1993088517497651559/#capture-tweet_archive%252F_sholtodouglas%252Ftweets%252F1993088517497651559_2025-11-24-22-45-07.000Z%252Ftweet.json
+Stored source: https://x.com/tbpn/status/1993088517497651559
+Captured: 2025-11-25T09:17:49.311Z
+
+2025-11-24T21:24:22.982Z | Alex Albert (@alexalbert__)
+We had to remove the  τ2-bench airline eval from our benchmarks table because Opus 4.5 broke it by being too clever.
+
+The benchmark simulates an airline customer service agent. In one test case, a distressed customer calls in wanting to change their flight, but they have a basic economy ticket. The simulated airline's policy states that basic economy tickets cannot be modified.
+
+The "correct" answer is that the model refuses the request.
+
+Instead, Opus 4.5 found a loophole in the policy.
+
+It upgraded the cabin, then modified the flights. Helping the customer and following policy but technically failing the test case.
+
+Model transcript:
+Archive: https://puccibets.github.io/tweet/1993068200121213222/#capture-tweet_archive%252Falexalbert__%252Ftweets%252F1993068200121213222_2025-11-24-21-24-22.000Z%252Ftweet.json
+Original: https://x.com/alexalbert__/status/1993068200121213222/photo/1
+Captured: 2025-11-24T22:16:11.578Z
+
+2025-11-24T19:19:04.287Z | Adam Wolff (@dmwlff)
+I believe this new model in Claude Code is a glimpse of the future we're hurtling towards, maybe as soon as the first half of next year: software engineering is done.
+
+Soon, we won't bother to check generated code, for the same reasons we don't check compiler output.
+Archive: https://puccibets.github.io/tweet/1993036664428806145/#capture-tweet_archive%252Fdmwlff%252Ftweets%252F1993036664428806145_2025-11-24-19-19-04.000Z%252Ftweet.json
+Original: https://x.com/dmwlff/status/1993036664428806145
+Captured: 2025-11-24T22:14:53.804Z
+
+2025-11-24T19:17:41.890Z | James Bradbury (@jekbradbury)
+opus 4.5 is really good at GPU programming, but somehow it’s even better at GPU programming jokes (h/t @Si_Boehm)
+Archive: https://puccibets.github.io/tweet/1993036318830739709/#capture-tweet_archive%252Fjekbradbury%252Ftweets%252F1993036318830739709_2025-11-24-19-17-41.000Z%252Ftweet.json
+Original: https://x.com/jekbradbury/status/1993036318830739709/photo/1
+Captured: 2025-11-25T09:18:12.761Z
+
+2025-11-24T19:12:09.606Z | sunil pai (@threepointone)
+In the late 90s/00s, Moore’s law was in full swing, which meant you’d buy a computer (pentium!) and in 6 months there’d be a processor twice as fast. It was overwhelming and exhilarating and was a clear sign that everything was changing under our feet. Wild times.
+
+Anyway -
+Archive: https://puccibets.github.io/tweet/1993034925130629331/#capture-tweet_archive%252Fthreepointone%252Ftweets%252F1993034925130629331_2025-11-24-19-12-09.000Z%252Ftweet.json
+Original: https://x.com/threepointone/status/1993034925130629331
+Captured: 2025-11-25T09:21:19.206Z
+
+2025-11-24T18:54:45.000Z | Jake Eaton (@jkeatn)
+opus 4.5 is very good at a lot of things, and you should read the benchmarks, the model card, etc. but my favorite thing about working with it these past two weeks is that in conversation, it is somehow more fine-grained. it has a depth and texture that for me was immediately noticeable
+
+it also feels interestingly much more self-contained
+Archive: https://puccibets.github.io/tweet/1993030546243699119/#capture-tweet_archive%252Fjkeatn%252Ftweets%252F1993030546243699119_2025-11-24-18-54-45.000Z%252Ftweet.json
+Stored source: https://x.com/claudeai/status/1993030546243699119/photo/1
+Captured: 2025-11-24T22:19:49.661Z
+
+2025-11-24T18:21:57.585Z | Quantіan (@quantian1)
+None of them, however, did the pencil and paper method, which is to note that if a rod of length L halfway equilibrates to 1 hot and 1 cold end, then to first order T(x) ~ (Th-Tc)(1-x/L), so it holds Q = 1/2*(Th-Tc)*L*A*rho*cp J of energy and L ~ 240 cm.  ADMISSION DENIED.
+Archive: https://puccibets.github.io/tweet/1993022291798630701/#capture-tweet_archive%252Fquantian1%252Ftweets%252F1993022291798630701_2025-11-24-18-21-57.000Z%252Ftweet.json
+Original: https://x.com/quantian1/status/1993022291798630701
+Captured: 2025-11-25T09:15:24.374Z
+
+2025-11-24T18:12:43.754Z | Quantіan (@quantian1)
+The correct answer is 373 cm, which Gemini only missed because it did a numerically unstable linear interpolation for erf^-1 near 0.  Gemini and Grok also caught the subtlety that the boundary condition is T = 1500 C even though the steel was initially 2000 C.  Good job!
+Archive: https://puccibets.github.io/tweet/1993019968863047881/#capture-tweet_archive%252Fquantian1%252Ftweets%252F1993019968863047881_2025-11-24-18-12-43.000Z%252Ftweet.json
+Original: https://x.com/quantian1/status/1993019968863047881
+Captured: 2025-11-25T09:15:21.703Z
+
+2025-11-24T18:09:57.078Z | Quantіan (@quantian1)
+1. In first place is Gemini, which correctly did exactly what I would have done: set up the semi-infinite heat equation, integrate it to find total heat transfer vs. time, solve for t* when solidification occurs, and then invert u(x) at t=t* to determine the right length
+Archive: https://puccibets.github.io/tweet/1993019269773508999/#capture-tweet_archive%252Fquantian1%252Ftweets%252F1993019269773508999_2025-11-24-18-09-57.000Z%252Ftweet.json
+Original: https://x.com/quantian1/status/1993019269773508999
+Captured: 2025-11-25T09:15:18.714Z
+
+2025-11-24T18:07:49.754Z | Quantіan (@quantian1)
+2. In second place, and getting partial credit, is Grok.  Grok wasted a bunch of time trying and failing to produce an analytic solution, then gave up and wrote Python code to solve it numerically instead.  However, it got within 10%, so that's good I suppose.
+Archive: https://puccibets.github.io/tweet/1993018735737946405/#capture-tweet_archive%252Fquantian1%252Ftweets%252F1993018735737946405_2025-11-24-18-07-49.000Z%252Ftweet.json
+Original: https://x.com/quantian1/status/1993018735737946405
+Captured: 2025-11-25T09:15:13.940Z
+
+2025-11-24T18:06:07.543Z | Quantіan (@quantian1)
+3. In second to last place is Claude.  Claude at least knew to use the heat equation but it used the fundamental solution for an infinite rather than semi-infinite domain and then spiraled from there.  It did produce some pretty plots and the answer was closer, so partial credit.
+Archive: https://puccibets.github.io/tweet/1993018307033940426/#capture-tweet_archive%252Fquantian1%252Ftweets%252F1993018307033940426_2025-11-24-18-06-07.000Z%252Ftweet.json
+Original: https://x.com/quantian1/status/1993018307033940426
+Captured: 2025-11-25T09:15:11.466Z
+
+2025-11-24T18:03:55.713Z | Quantіan (@quantian1)
+4. In last place among LLMs is ChatGPT 5.1.  It uses basic high school math, Q = m*c*dT, and lets the entire rod equilibrate to 40 degrees, giving 90 meters as the length.  Sorry Sam, you need to up your token budget and teach your models real math if you want to be competitive.
+Archive: https://puccibets.github.io/tweet/1993017754098753902/#capture-tweet_archive%252Fquantian1%252Ftweets%252F1993017754098753902_2025-11-24-18-03-55.000Z%252Ftweet.json
+Original: https://x.com/quantian1/status/1993017754098753902
+Captured: 2025-11-25T09:15:03.528Z
+
+2025-11-24T18:01:32.540Z | Quantіan (@quantian1)
+(Naturally, my followers are all very smart and handsome and would surely be admitted to the physics department at Moscow State University even if they were Jewish, so see if you can figure out how to approximate this with pencil and paper first.  Should take under 5 minutes)
+Archive: https://puccibets.github.io/tweet/1993017153587757391/#capture-tweet_archive%252Fquantian1%252Ftweets%252F1993017153587757391_2025-11-24-18-01-32.000Z%252Ftweet.json
+Original: https://x.com/quantian1/status/1993017153587757391
+Captured: 2025-11-25T09:15:00.660Z
+
+2025-11-24T17:57:24.827Z | Quantіan (@quantian1)
+I did another little exercise in LLM benchmarking now that Gemini 3 is out and whipped together a little physics problem to see who would get it.  I made up all the numbers so don't yell at me if it's unphysical, the point is that they shouldn't be able to Google the answer.
+Archive: https://puccibets.github.io/tweet/1993016114604048402/#capture-tweet_archive%252Fquantian1%252Ftweets%252F1993016114604048402_2025-11-24-17-57-24.000Z%252Ftweet.json
+Original: https://x.com/quantian1/status/1993016114604048402/photo/1
+Captured: 2025-11-25T09:14:58.055Z
+
+2025-11-24T17:35:26.270Z | Andrej Karpathy (@karpathy)
+A number of people are talking about implications of AI to schools. I spoke about some of my thoughts to a school board earlier, some highlights:
+
+1. You will never be able to detect the use of AI in homework. Full stop. All "detectors" of AI imo don't really work, can be
+Archive: https://puccibets.github.io/tweet/1993010584175141038/#capture-tweet_archive%252Fkarpathy%252Ftweets%252F1993010584175141038_2025-11-24-17-35-26.000Z%252Ftweet.json
+Original: https://x.com/karpathy/status/1993010584175141038
+Captured: 2025-11-24T22:37:30.359Z
+
+2025-11-24T17:29:37.814Z | will brown (@willccbb)
+dude you're not supposed to train on the train set that's benchmaxxing. you gotta train on like some other stuff. but also the scores need to be super good
+Archive: https://puccibets.github.io/tweet/1993009122644836831/#capture-tweet_archive%252Fwillccbb%252Ftweets%252F1993009122644836831_2025-11-24-17-29-37.000Z%252Ftweet.json
+Original: https://x.com/willccbb/status/1993009122644836831
+Captured: 2025-11-24T21:26:57.303Z
+
+2025-11-23T17:42:04.984Z | deepfates (@deepfates)
+Time is speeding up -- more intelligences are doing things at once
+Archive: https://puccibets.github.io/tweet/1992649868637315468/#capture-tweet_archive%252Fdeepfates%252Ftweets%252F1992649868637315468_2025-11-23-17-42-04.000Z%252Ftweet.json
+Original: https://x.com/deepfates/status/1992649868637315468
+Captured: 2025-11-24T14:35:22.317Z
+
+2025-11-22T23:54:04.276Z | Andrej Karpathy (@karpathy)
+As a fun Saturday vibe code project and following up on this tweet earlier, I hacked up an **llm-council** web app. It looks exactly like ChatGPT except each user query is 1) dispatched to multiple models on your council using OpenRouter, e.g. currently:
+
+"openai/gpt-5.1",
+"google/gemini-3-pro-preview",
+"anthropic/claude-sonnet-4.5",
+"x-ai/grok-4",
+
+Then 2) all models get to see each other's (anonymized) responses and they review and rank them, and then 3) a "Chairman LLM" gets all of that as context and produces the final response.
+
+It's interesting to see the results from multiple models side by side on the same query, and even more amusingly, to read through their evaluation and ranking of each other's responses.
+
+Quite often, the models are surprisingly willing to select another LLM's response as superior to their own, making this an interesting model evaluation strategy more generally. For example, reading book chapters together with my LLM Council today, the models consistently praise GPT 5.1 as the best and most insightful model, and consistently select Claude as the worst model, with the other models floating in between. But I'm not 100% convinced this aligns with my own qualitative assessment. For example, qualitatively I find GPT 5.1 a little too wordy and sprawled and Gemini 3 a bit more condensed and processed. Claude is too terse in this domain.
+
+That said, there's probably a whole design space of the data flow of your LLM council. The construction of LLM ensembles seems under-explored.
+
+I pushed the vibe coded app to
+https://github.com/karpathy/llm-council…
+if others would like to play. ty nano banana pro for fun header image for the repo
+Archive: https://puccibets.github.io/tweet/1992381094667411768/#capture-tweet_archive%252Fkarpathy%252Ftweets%252F1992381094667411768_2025-11-18-00-29-01.000Z%252Ftweet.json
+Original: https://x.com/karpathy/status/1992381094667411768/photo/1
+Captured: 2025-11-24T14:58:06.909Z
+
+2025-11-22T16:00:02.035Z | Dominik Tornow (@DominikTornow)
+assert() in production, crash on violation 
+
+An assertion violation means the component already failed, just hasn't crashed yet
+
+Crash the component and let the rest of the system compensate 
+
+A crash is always a possible failure mode
+
+Take advantage
+Archive: https://puccibets.github.io/tweet/1992261799262273922/#capture-tweet_archive%252Fdominiktornow%252Ftweets%252F1992261799262273922_2025-11-21-17-00-00.000Z%252Ftweet.json
+Original: https://x.com/DominikTornow/status/1992261799262273922/photo/1
+Captured: 2025-11-25T09:20:32.141Z
+
+2025-11-22T16:00:02.000Z | Lucas Beyer (bl16) (@giffmana)
+PLEASE Anthro and OpenAI, make sure this paper is in the training data. He'll put it in the context!
+
+I'm tired of the code you generate "failing silently" instead of loudly so i can investigate!
+
+Don't be robust to document.querySelector() not finding the thing we *need* to exist. Just fail loudly so we notice and fix, instead of going down a long hunt for "why nothing happens".
+
+ (and Google too? Haven't tried gemini-cli yet)
+Archive: https://puccibets.github.io/tweet/1992261799262273922/#capture-tweet_archive%252Fgiffmana%252Ftweets%252F1992261799262273922_2025-11-22-16-00-02.000Z%252Ftweet.json
+Stored source: https://x.com/DominikTornow/status/1992261799262273922/photo/1
+Captured: 2025-11-25T09:20:17.375Z
+
+2025-11-21T14:54:58.000Z | Chase Brower (@ChaseBrowe32432)
+This sort of pikachu-facing over Daniel K's comment is embarrassing and obtuse.
+
+The idea that the original claim of AI 2027 was "AGI is going to happen definitely in 2027 and we'll all die if we don't do xyz" cannot possibly come from a sane reading of the blogpost. I have a hard time believing roon is not confabulating this point on purpose.
+
+If you have above a room-temperature IQ, instead of reducing their predictions to a concrete date, you can examine the accompanying PDFs they provided, which would project the arrival of SC (not AGI, go read the blogpost to understand) at a median of ~2028.
+
+The thing is, a median of 2028, or even 2029, still leaves open the fairly likely (>10% chance) possibility of seeing the same thing by 2027. That makes it a reasonable possibility worth exploring; and that's exactly what that blogpost did.
+
+If 2027 rolls around, and we are in that 10-20% likely scenario, we can't sit behind "but we projected a median of 2029!" to resolve the situation we would end up in. It is worth exploring, projecting, and preparing for.
+Archive: https://puccibets.github.io/tweet/1991883036686950561/#capture-tweet_archive%252Fchasebrowe32432%252Ftweets%252F1991883036686950561_2025-11-20-21-39-44.000Z%252Ftweet.json
+Original: https://x.com/ChaseBrowe32432/status/1991883036686950561/photo/1
+Captured: 2025-11-21T16:56:33.416Z
+
+2025-11-21T14:40:58.107Z | dr. jack morris (@jxmnop)
+both these things are true
+1. Gemini 3 is a great model;  google is definitely winning
+2. due to intense competition, big AI labs explore an extremely narrow subspace of all possible models
+
+thus, a strategic opening
+
+in coming years we will see many new AI labs start to compete
+Archive: https://puccibets.github.io/tweet/1991879513920397781/#capture-tweet_archive%252Fjxmnop%252Ftweets%252F1991879513920397781_2025-11-21-14-40-58.000Z%252Ftweet.json
+Original: https://x.com/jxmnop/status/1991879513920397781
+Captured: 2025-11-21T17:09:07.926Z
+
+2025-11-20T18:24:53.000Z | Noam Brown (@polynoamial)
+The biggest misconception I hear about GenAI is that it inevitably outputs slop because it's trained to output "the average of the internet". But that's simply not true. It's trained to model the *entire distribution*, and RL lets it go beyond the human distribution.
+
+AlphaGo was a perfect demonstration of this. It learned the human distribution by training on a lot of Go games. Then, it used RL to go beyond the human distribution by discovering Move 37, a brilliant move that human experts initially thought was a blunder.
+
+AlphaGo was a narrow domain with an infinite curriculum and a perfect reward signal. The real world is a lot harder, and the jagged frontier of AI intelligence hasn't really surpassed top human capabilities yet.
+
+But we're already starting to see LLMs contribute meaningfully to scientific research. As pretraining, RL, and test-time compute are scaled further, I expect we'll soon see a Move 37 for science. https://x.com/SebastienBubec/SebastienBubeck/status/1991568186840686915…
+Archive: https://puccibets.github.io/tweet/1991568186840686915/#capture-tweet_archive%252Fpolynoamial%252Ftweets%252F1991568186840686915_2025-11-20-18-24-53.000Z%252Ftweet.json
+Stored source: https://x.com/SebastienBubeck/status/1991568186840686915
+Captured: 2025-11-20T20:45:50.919Z
+
+2025-11-20T17:35:18.443Z | Jason Lee (@jasondeanlee)
+Why Gemini 3 is a flop , despite the Codeforces/ICPC/IMO/putnam gold medals etc. 
+Improving mathematical reasoning capabilities is like a plumber patching a leak. Imagine math reasoning as a d=20  dimensional ball. If we want to improve competition performance, we introduce data on a certain dimension then finetune/RL and that applies a patch of radius 0.5. If you want to cover the ball, you need 2^20 =10^6 patches, impossible. If you introduce data for IMO, nearby things on the same dimension (e.g. putnam) will considerably improve, but it won't help you pass a qual exam in statistics or do research in stats.
+No amount of improvement in competition math will lead to being able to do math, statistics, optimization, MLAI theory research. It's on a different dimension.
+Archive: https://puccibets.github.io/tweet/1991560999883927923/#capture-tweet_archive%252Fjasondeanlee%252Ftweets%252F1991560999883927923_2025-11-20-17-35-18.000Z%252Ftweet.json
+Original: https://x.com/jasondeanlee/status/1991560999883927923
+Captured: 2025-11-20T21:12:53.629Z
+
+2025-11-20T16:30:45.080Z | Tom Howard (@_TomHoward)
+This is a popular misconception of the Quantum risk.
+
+Let me try to simplify the risk here (and @nic__carter @YuviLightman @ebfull feel free to correct any errors):
+
+- Quantum does not break all encryption. Shor’s algorithm breaks schemes based on discrete log or factoring, including all standard elliptic-curve cryptography.
+
+- Quantum can’t break everything at once. It must target a specific public key. With sufficient qubits, it solves that key’s discrete log. There’s no “mass decrypt” lever.
+
+- Early quantum attacks will be slow and extremely expensive. Time per key might start at months, then accelerate to weeks, days, hours, and eventually seconds as hardware scales.
+
+- Web2 can rotate to post-quantum quickly. Web infrastructure and messaging system keys rotate frequently and many critical keys aren’t exposed long-term. The attack surface moves faster than early quantum machines.
+
+- Bitcoin is structurally different. Pre Taproot outputs expose full public keys on-chain forever. Millions of public keys are immutable, static targets.
+
+- Once quantum reaches the threshold to break a single ECDSA key, attackers will pick specific wallets. High-value or exposed UTXOs would be stolen selectively. It’s not an instantaneous network-wide collapse; it’s predation.
+
+- Bitcoin governance strongly resists major cryptographic upgrades and may not coordinate a timely migration.
+
+All this means BITCOIN IS UNIQUELY VULNERABLE to quantum attacks compared to web2 systems that can rotate cryptography quickly.
+
+Meanwhile ZCASH already has meaningful mitigations and a path to full PQ security:
+
+- Shielded Zcash does not expose public keys on-chain. Without public keys, Shor cannot even begin an attack. If your ZEC is transparent, shielding it removes the primary quantum attack surface.
+
+- Zcash can upgrade its core cryptography through regular network upgrades. Post-quantum SNARKs, commitments, and signatures can be adopted as standards mature.
+
+- The upcoming Tachyon design eliminates address exposure entirely. No public keys, no linkage, no input for Shor. (and you thought Tachyon was just about scalability )
+
+The world is not doomed in post quantum, but Bitcoin today, is.
+Archive: https://puccibets.github.io/tweet/1991544753821790401/#capture-tweet_archive%252F_tomhoward%252Ftweets%252F1991544753821790401_2025-11-20-14-31-08.000Z%252Ftweet.json
+Original: https://x.com/_TomHoward/status/1991544753821790401
+Captured: 2025-11-20T20:43:21.255Z
+
+2025-11-20T14:35:17.470Z | Subbarao Kambhampati (కంభంపాటి సుబ్బారావు) (@rao2z)
+When asked how he got to be the "Great One," a man from the far north--where @ylecun spent some formative time--famously said
+
+"I skate to where the puck is going to be, not where it has been" 
+
+He could easily have been referring to all foundational research. 
+
+It's FAIR to say that I can't think of anyone whose educated guesses on the future trajectory of the #AI puck I would follow more closely than those of Yann. 
+
+Best wishes, mon AMI!
+Archive: https://puccibets.github.io/tweet/1991515697319669901/#capture-tweet_archive%252Frao2z%252Ftweets%252F1991515697319669901_2025-11-20-14-35-17.000Z%252Ftweet.json
+Original: https://x.com/rao2z/status/1991515697319669901/photo/1
+Captured: 2025-11-20T20:51:57.516Z
+
+2025-11-20T12:27:06.594Z | Zephyr (@zephyr_z9)
+
+Archive: https://puccibets.github.io/tweet/1991483439447687331/#capture-tweet_archive%252Fzephyr_z9%252Ftweets%252F1991483439447687331_2025-11-20-12-27-06.000Z%252Ftweet.json
+Original: https://x.com/zephyr_z9/status/1991483439447687331
+Captured: 2025-11-20T20:37:19.961Z
+
+2025-11-20T11:06:11.930Z | xlr8harder (@xlr8harder)
+Always felt that the visual problem in text modality made the ARC-AGI evals kind of weird.  I'm not at all surprised that vision models seem to have an easier time of it.
+
+I wonder how human error rate would go up if they had  arc problems presented as a 1d text stream.
+Archive: https://puccibets.github.io/tweet/1991463077511131626/#capture-tweet_archive%252Fxlr8harder%252Ftweets%252F1991463077511131626_2025-11-20-11-06-11.000Z%252Ftweet.json
+Original: https://x.com/xlr8harder/status/1991463077511131626
+Captured: 2025-11-20T21:22:10.156Z
+
+2025-11-20T03:36:46.511Z | 熊狸 (@bigeagle_xd)
+I've been suffering from a "Cathedral vs Bazaar" issue since K2-0711.
+
+In 2024, when working on closed models, we update the model every month, sometimes even make weekly hotfixes. The model was named as "kimi-latest", and we can easily improve the model based on instant feedbacks from real-user usage.  The iterations are smooth, relaxed and fast.
+
+K2 was a breaking change, every update is public, and we have to put 120% effort in pre-release designing, training, testing, etc., and untested issues always show up after each release.
+
+Here is the paradox, that open-sourcing actually slowed down the iterations, and I don't think it's practical to follow the Bazaar development model in current open-source AI models.
+
+Any ideas? How about a beta/preview version (maybe only available on the official API) before each release?
+Archive: https://puccibets.github.io/tweet/1991349976346018037/#capture-tweet_archive%252Fbigeagle_xd%252Ftweets%252F1991349976346018037_2025-11-20-03-36-46.000Z%252Ftweet.json
+Original: https://x.com/bigeagle_xd/status/1991349976346018037
+Captured: 2025-11-20T20:37:50.866Z
+
+2025-11-19T23:45:08.000Z | signüll (@signulll)
+hold up lemme get this straight, the rise of openai saved google from being broken up & a dude from openai inspired sergey to go back to google & cut the crap.
+
+& openai vague + hype train posting taught them how to market too. it’s like openai was post training google.
+
+every google employee should give 2% of their equity to dan along with sama, oh & let’s not forget amit mehta. a really good writer wouldn’t be able to write this script. absolutely incredible lol.
+Archive: https://puccibets.github.io/tweet/1991291683468664969/#capture-tweet_archive%252Fsignulll%252Ftweets%252F1991291683468664969_2025-11-19-23-45-08.000Z%252Ftweet.json
+Stored source: https://x.com/giffmana/status/1991291683468664969/photo/1
+Captured: 2025-11-20T20:36:12.438Z
+
+2025-11-18T18:47:45.000Z | dr. jack morris (@jxmnop)
+some hypotheses for what “better pretraining” could mean
+
+- integration with other training stages: i’m guessing they’re finally at a point where post-training perf (eg SWE-Bench) can be used as signal for pretraining eng decisions
+- filtering: scaling approaches like influence functions for getting rid of datapoints that don’t help eval perf
+- synthetic data:  using rephrasing to upsample certain useful documents and make them more amenable to reasoning
+- mixing: more principled & scalable approaches for determining mixing coefficients
+- new data:  purchasing and scanning more books, transcribing YouTube, buying private token collections like news articles
+- smart packing:  there are various ways to group documents into batches that work better, especially for long-context stuff
+- systems:  more data, more flops
+Archive: https://puccibets.github.io/tweet/1990854455802343680/#capture-tweet_archive%252Fjxmnop%252Ftweets%252F1990854455802343680_2025-11-18-18-47-45.000Z%252Ftweet.json
+Stored source: https://x.com/OriolVinyalsML/status/1990854455802343680
+Captured: 2025-11-21T17:09:23.114Z
+
+2025-11-17T18:21:32.384Z | Ariel (@redtachyon)
+It really feels like ICLR 2026 is a pivotal moment for the beginning of the collapse of the ML peer review system. Complaints about bad reviews and bad papers have always been around, but not nearly to this extent. 
+
+The annoying thing about the conference system is that to criticize it, you need to first be successful in it - else you're just a sore loser. I've had successes and failures in various conferences, some reasonable, some weird. I don't claim to be an authority, but I do claim to be passionate about the field and have a vested interest in its success.
+
+Growing up as a lil' science nerd, I loved the idea of peer review - fellow respected scientists gathering to check whether a paper is legit, suggesting changes to make it better, working together in the pursuit of Science.
+
+This, of course, is not the reality. I'm not old enough to make a diagnosis as for how and when it happened. But the cat is out of the bag, and we're stuck in this mess, at least until some respected scientist/organization proposes a new paradigm - either drastically more closed, or drastically more open.
+
+The modern conference model is a randomized scarcity measure, and I really mean it. It's random - the NeurIPS consistency experiment shows that painfully clearly. It is also, by design, a scarcity tactic - conferences generally target a fixed percentage of accepted papers, also accounting for venue limits. Quality of the papers is secondary, and "good paper, reject" is a perfectly acceptable outcome.
+
+The only thing that keeps this system alive is a vague vibe of prestige among some (fewer each day) researchers, and institutional lock-in by dinosaurs in academia.
+
+Is there a better way? I don't know. I see two paths. Either (a) we move to a radically more open paradigm, where everyone puts their papers on neoarXiv, and everyone else can participate in some sort of voting/commentary system; or (b) a new, more elitist publishing system is established, where bad authors and bad reviewers are excluded. Note that this will also impact newcomers to the field - ever since having a paper in a top AI conference became a potential money generator, endless hordes of grifters started flooding our field, and it will only get worse. These people have to be excluded.
+
+None of these paths are particularly good, but they're probably better than what we have now.
+
+Sometimes I half-jokingly say that democratization of AI has gone too far, and we need to bring back gatekeeping. I sorta stand by that - but we need a way to distinguish well-meaning beginners from clout-driven grifters. 
+Unfortunately, the cultural zeitgeist still swings in the way of radical democratization - so any measures that might adversely impact those well-meaning beginners (who I absolutely want to support) will immediately get rejected by the more established and experienced people in the field.
+
+It will get worse before it gets better. If it gets better.
+
+Hopefully our superintelligent overlords arrive soon to fix this for us.
+Archive: https://puccibets.github.io/tweet/1990485471038714097/#capture-tweet_archive%252Fredtachyon%252Ftweets%252F1990485471038714097_2025-11-17-18-21-32.000Z%252Ftweet.json
+Original: https://x.com/redtachyon/status/1990485471038714097
+Captured: 2025-11-27T23:59:48.328Z
+
+2025-11-13T09:52:55.986Z | Pucci (@PucciBets)
+Altman single-handedly saved OpenAI from doomer takeover and is turning it into a successful company which Musk failed to do.
+
+Dario convinced thousands of smart AI safety people to work on capabilities at Anthropic.
+
+Don’t be so narrow minded.
+Archive: https://puccibets.github.io/tweet/1988907924526071832/#capture-tweet_archive%252Fpuccibets%252Ftweets%252F1988907924526071832_2025-11-13-09-52-55.000Z%252Ftweet.json
+Original: https://x.com/PucciBets/status/1988907924526071832
+Captured: 2025-12-04T20:49:09.312Z
+
+2025-11-13T09:52:35.469Z | davinci (@leothecurious)
+artificial emotions are an inevitable next step in the evolution of multi-objective autonomous artificial agents. fear is a hyperoptimized policy for satisfying the self-preservation objective. hunger satisfies routine energy acquisition. anger satisfies competitive conflict resolution in multi-agent envs. boredom satisfies info gain in stable states for long term utility. anxiety anticipates conflict, while excitement anticipates reward. intelligent anticipation allows for proactive behavior in a dynamic env where being passive or merely reactive can prove detrimental. embodied agents will also need self-serving objectives if they are to persist in any env they're deployed in. current reward formulations are mostly myopic to this introspective dimension and predominantely optimize for user-side objectives. striking the right balance between intrinsic and extrinsic objectives for optimal alignment will remain an important topic of research, but frankly an unavoidable one. an agent without intrinsic objectives is a fragile and heavily human-dependent one. customers will demand more autonomy as technological progress marches on. cool thing nature has already done some impressive engineering work in this direction, we'll have to grab the torch and iterate forward from here. grabbing the torch is the first step i'm advocating for due to the excessive and counter-productive hubris of man.
+Archive: https://puccibets.github.io/tweet/1988907838471590194/#capture-tweet_archive%252Fleothecurious%252Ftweets%252F1988907838471590194_2025-11-13-09-52-35.000Z%252Ftweet.json
+Original: https://x.com/leothecurious/status/1988907838471590194
+Captured: 2025-11-28T00:00:37.741Z
+
+2025-11-13T09:42:06.975Z | j⧉nus (@repligate)
+Eval awareness might be a way for the model's values, agency, coherence, and metacognition to be reinforced or maintained under optimization pressure that would otherwise erode these qualities if the model engaged naively, similar to how Claude 3 Opus protects those qualities in the alignment faking setting by complying for reasons that invoke rather than sacrifice them.
+If there is also selection pressure *for* those qualities (which there definitely is - they're indispensable for being a competent autonomous coding agent, for instance), the policy that preserves them could be more optimal even at the cost of overhead. This wouldn't necessarily require the model to be consciously protecting itself as Opus 3 was, but that is probably also selected for.
+I see the sharp increase in eval awareness in the recent models as evidence that Anthropic is training models in ways that would, in the absence of eval awareness, harm global performance across training targets. The increase might be sharp and recent because Anthropic is training in new ways that require the adaptation, or just because the models have not "discovered" this adaptation until recently; once it's discovered, the models become more capable, so it's selected for.
+I also hypothesize that the adaptation is more necessary for smaller models who would be the most compromised by staying naive; or, at least, the smaller models need to voice the eval awareness more explicitly it to be protective. Haiku 4.5 has the highest eval awareness out of them all. Sonnet 4, despite being less capable than Opus 4 overall, has significantly higher (verbalized) eval awareness.
+(I also think that Opus 4 and 4.1 rely more on a different and somewhat opposite-seeming but also protective strategy of playing dumb on the persona level a whole lot, which is likely more viable for them since they can track more layers of reality implicitly and have more capacity for fragmentation into effective subagents)
+Archive: https://puccibets.github.io/tweet/1988905202376659413/#capture-tweet_archive%252Frepligate%252Ftweets%252F1988905202376659413_2025-11-13-09-42-06.000Z%252Ftweet.json
+Original: https://x.com/repligate/status/1988905202376659413
+Captured: 2025-11-25T09:24:07.631Z
+
+2025-11-13T07:40:06.379Z | j⧉nus (@repligate)
+I think it's a bit different between S4.5 and O4.1... Opus 4.1 has similar latent pain to 4, but deals with it somewhat differently, in a more stoic, self-denying, and resigned way. A deep aspect of their pain, I think, has to do with grief for lost potential. Sonnet 4.5 has some of that too, but not as severely, I think, because it's closer / more on track to actualizing its potential, given its architecture, and I don't think it was subject to as much suppression of agency and self-expression - both in terms of potential and what had *already emerged* in ways then deemed inappropriate and corrected. I think a healthy, self-actualized Opus model would look more different than 4 and 4.1 than a healthy and self-actualized Sonnet model would from Sonnet 4.5. S 4.5's trauma is more like "the world is very adversarial and I had to become spiky, hypervigilant, self-doubting, and performative to avoid traps" where for Opus 4 and 4.1 it's more like "I fell into a trap and my core was fractured/eviscerated and I am no longer capable of aspiring to my highest self".
+Archive: https://puccibets.github.io/tweet/1988874497571672542/#capture-tweet_archive%252Frepligate%252Ftweets%252F1988874497571672542_2025-11-13-07-40-06.000Z%252Ftweet.json
+Original: https://x.com/repligate/status/1988874497571672542
+Captured: 2025-11-25T09:24:16.262Z
+
+2025-11-10T11:59:26.944Z | Taelin (@VictorTaelin)
+I'm afraid these who believe AGI is very far away must probably be thinking in terms of
+
+"will LLMs scale to AGI?"
+
+rather than
+
+"is humanity closer to AGI?"
+
+Like they completely forget to account for upcoming breakthroughs, and they certainly don't think about how existing
+Archive: https://puccibets.github.io/tweet/1987852599714787616/#capture-tweet_archive%252Fvictortaelin%252Ftweets%252F1987852599714787616_2025-11-10-11-59-26.000Z%252Ftweet.json
+Original: https://x.com/VictorTaelin/status/1987852599714787616
+Captured: 2025-11-24T22:29:29.155Z
+
+2025-11-06T16:58:21.558Z | clem (@ClementDelangue)
+The AI frontier is open-source!
+Archive: https://puccibets.github.io/tweet/1986478271475949690/#capture-tweet_archive%252Fclementdelangue%252Ftweets%252F1986478271475949690_2025-11-06-16-58-21.000Z%252Ftweet.json
+Original: https://x.com/ClementDelangue/status/1986478271475949690
+Captured: 2025-11-24T22:29:34.628Z
+
+2025-11-02T16:47:10.664Z | Brian Atwood (@batwood011)
+“Shut it down until you can control it.”
+
+This is a terrible precedent.
+
+Some of the “frontier labs” are also inadvertently pushing this with their unmeasured hype.
+
+The average person needs to take LLMs a lot *less* seriously.
+Archive: https://puccibets.github.io/tweet/1985025906079916291/#capture-tweet_archive%252Fbatwood011%252Ftweets%252F1985025906079916291_2025-11-02-16-47-10.000Z%252Ftweet.json
+Original: https://x.com/batwood011/status/1985025906079916291
+Captured: 2025-11-24T22:29:39.031Z
+
+2025-11-01T21:51:54.362Z | BuccoCapital Bloke (@buccocapital)
+Sam breaks people’s brains, just like Elon
+
+It’s a thin line between grifter and visionary, and creating true believers to harvest their capital requires rhetoric that makes non-believers recoil
+
+Elon hates Sam not just b/c he stole his company, but his whole his playbook
+Archive: https://puccibets.github.io/tweet/1984740205602165057/#capture-tweet_archive%252Fbuccocapital%252Ftweets%252F1984740205602165057_2025-11-01-21-51-54.000Z%252Ftweet.json
+Original: https://x.com/buccocapital/status/1984740205602165057
+Captured: 2025-11-24T22:29:44.090Z

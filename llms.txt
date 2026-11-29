@@ -1,0 +1,15 @@
+# Pucci Tweet Archive
+
+> A static archive of captured public tweets. Read the monthly HTML directly or use the exports.
+
+- [Browse by month](https://puccibets.github.io/archive/)
+- [Archive manifest and monthly JSON and text exports](https://puccibets.github.io/data/manifest.json)
+- [All captures in JSON Lines](https://puccibets.github.io/data/all-tweets.jsonl)
+- [Sitemap](https://puccibets.github.io/sitemap.xml)
+
+Cite archive_url for the primary capture at /tweet/{id}/ or capture_url for the exact capture.
+Dates use UTC. created_at is publication time and archived_at is capture time.
+created_at_source identifies Snowflake-derived or recorded dates. recorded_timestamp retains the original ingest timestamp field.
+source_conflict flags nonstandard capture folders or mismatches with the stored source URL. Treat those dates and attributions as recorded.
+type uses available reply, quote, and repost metadata. The original type can include legacy records with no relationship metadata.
+Missing optional values are null. Media paths beginning with / are relative to this site's origin.

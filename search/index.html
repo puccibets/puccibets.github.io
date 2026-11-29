@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search archived tweets | Pucci Archive</title>
+<link rel="canonical" href="https://puccibets.github.io/search/">
+<link rel="stylesheet" href="/archive_assets/archive.css">
+
+<script src="/archive_assets/search.js" defer></script>
+</head>
+<body>
+<nav aria-label="Archive navigation"><a href="/">Home</a> <a href="/archive/">Browse by month</a> <a href="/search/">Search tweets</a> <a href="/archive/#downloads">Downloads</a></nav>
+<main>
+<h1>Search archived tweets</h1>
+
+<form action="/search/" method="get">
+  <label class="keyword">Keywords <input type="search" name="q" placeholder="Tweet text, author, or handle"></label>
+  <label>Year <select name="year"><option value="">All years</option><option>2026</option><option>2025</option></select></label>
+  <label>Month <select name="month"><option value="">All months</option><option value="01">January</option><option value="02">February</option><option value="03">March</option><option value="04">April</option><option value="05">May</option><option value="06">June</option><option value="07">July</option><option value="08">August</option><option value="09">September</option><option value="10">October</option><option value="11">November</option><option value="12">December</option></select></label>
+  <label>Type <select name="type">
+    <option value="">All tweets</option><option value="original">Original tweets</option>
+    <option value="reply">Replies</option><option value="quote">Quotes</option>
+    <option value="repost">Reposts</option><option value="media">Tweets with media</option>
+  </select></label>
+  <button type="submit">Search</button>
+</form>
+<noscript><p>Keyword search requires JavaScript. <a href="/archive/">Browse by month</a> to read the archive.</p></noscript>
+<p id="search-status" role="status"></p>
+<div id="search-results"></div>
+<button id="more-results" type="button" hidden>Show more results</button>
+
+</main>
+</body>
+</html>

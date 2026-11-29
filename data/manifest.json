@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "title": "Pucci Tweet Archive",
+  "base_url": "https://puccibets.github.io",
+  "tweet_count": 258,
+  "capture_count": 267,
+  "all_tweets": "/data/all-tweets.jsonl",
+  "months": [
+    {
+      "month": "2026-01",
+      "count": 51,
+      "html": "/archive/2026/01.html",
+      "json": "/data/2026-01.json",
+      "text": "/data/2026-01.txt"
+    },
+    {
+      "month": "2025-12",
+      "count": 118,
+      "html": "/archive/2025/12.html",
+      "json": "/data/2025-12.json",
+      "text": "/data/2025-12.txt"
+    },
+    {
+      "month": "2025-11",
+      "count": 82,
+      "html": "/archive/2025/11.html",
+      "json": "/data/2025-11.json",
+      "text": "/data/2025-11.txt"
+    },
+    {
+      "month": "2025-10",
+      "count": 3,
+      "html": "/archive/2025/10.html",
+      "json": "/data/2025-10.json",
+      "text": "/data/2025-10.txt"
+    },
+    {
+      "month": "2025-09",
+      "count": 2,
+      "html": "/archive/2025/09.html",
+      "json": "/data/2025-09.json",
+      "text": "/data/2025-09.txt"
+    },
+    {
+      "month": "2025-08",
+      "count": 9,
+      "html": "/archive/2025/08.html",
+      "json": "/data/2025-08.json",
+      "text": "/data/2025-08.txt"
+    },
+    {
+      "month": "2025-06",
+      "count": 2,
+      "html": "/archive/2025/06.html",
+      "json": "/data/2025-06.json",
+      "text": "/data/2025-06.txt"
+    }
+  ]
+}

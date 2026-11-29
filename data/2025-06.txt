@@ -1,0 +1,25 @@
+June 2025
+
+2025-06-26T16:45:21.000Z | Andrej Karpathy (@karpathy)
+The race for LLM "cognitive core" - a few billion param model that maximally sacrifices encyclopedic knowledge for capability. It lives always-on and by default on every computer as the kernel of LLM personal computing.
+Its features are slowly crystalizing:
+
+- Natively multimodal text/vision/audio at both input and output.
+- Matryoshka-style architecture allowing a dial of capability up and down at test time.
+- Reasoning, also with a dial. (system 2)
+- Aggressively tool-using.
+- On-device finetuning LoRA slots for test-time training, personalization and customization.
+- Delegates and double checks just the right parts with the oracles in the cloud if internet is available.
+
+It doesn't know that William the Conqueror's reign ended in September 9 1087, but it vaguely recognizes the name and can look up the date. It can't recite the SHA-256 of empty string as e3b0c442..., but it can calculate it quickly should you really want it.
+
+What LLM personal computing lacks in broad world knowledge and top tier problem-solving capability it will make up in super low interaction latency (especially as multimodal matures), direct / private access to data and state, offline continuity, sovereignty ("not your weights not your brain"). i.e. many of the same reasons we like, use and buy personal computers instead of having thin clients access a cloud via remote desktop or so.
+Archive: https://puccibets.github.io/tweet/1938277414687121531/#capture-tweet_archive%252Fkarpathy%252Ftweets%252F1938277414687121531_2025-06-26-16-45-21.000Z%252Ftweet.json
+Stored source: https://x.com/osanseviero/status/1938277414687121531/photo/1
+Captured: 2026-01-05T16:34:55.029Z
+
+2025-06-14T20:23:11.297Z | Pucci (@PucciBets)
+
+Archive: https://puccibets.github.io/tweet/1933983577865400599/#capture-tweet_archive%252Fpuccibets%252Ftweets%252F1933983577865400599_2025-06-14-20-23-11.000Z%252Ftweet.json
+Original: https://x.com/PucciBets/status/1933983577865400599
+Captured: 2025-11-24T22:29:59.900Z
