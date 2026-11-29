@@ -40,6 +40,37 @@ async function loadCaptures(year, month) {
   return text.trimEnd().split("\n").filter(Boolean).map(line => JSON.parse(line));
 }
 
+function createMedia(row) {
+  const gallery = document.createElement("div");
+  gallery.className = "archive-media";
+  row.media.forEach((url, index) => {
+    const attachment = document.createElement("div");
+    attachment.className = "attachment";
+    const link = document.createElement("a");
+    link.href = url;
+    link.textContent = "Open attachment " + (index + 1);
+    const kind = row.media_types?.[url];
+    if (kind === "image") {
+      const image = document.createElement("img");
+      image.src = url;
+      image.alt = "Archived image " + (index + 1);
+      image.loading = "lazy";
+      image.decoding = "async";
+      link.replaceChildren(image);
+    } else if (kind === "video") {
+      const video = document.createElement("video");
+      video.src = url;
+      video.controls = true;
+      video.playsInline = true;
+      video.preload = "none";
+      attachment.append(video);
+    }
+    attachment.append(link);
+    gallery.append(attachment);
+  });
+  return gallery;
+}
+
 function createResult(row) {
   const article = document.createElement("article");
   const title = document.createElement("h2");
@@ -64,6 +95,7 @@ function createResult(row) {
   text.className = "tweet-text";
   text.textContent = row.text || "No text in this capture.";
   article.append(title, meta, text);
+  if (row.media.length) article.append(createMedia(row));
   return article;
 }
 

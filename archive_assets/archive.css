@@ -36,6 +36,21 @@ article {
 article:target { border-color: #56d6ff; }
 .meta { color: #9ab0d0; font-size: 0.9rem; margin: 0.2rem 0 0.75rem; }
 .tweet-text { white-space: pre-wrap; }
+.archive-media {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 0.65rem;
+  margin-top: 0.75rem;
+}
+
+.attachment img, .attachment video {
+  display: block;
+  max-width: 100%;
+  max-height: 35rem;
+  border-radius: 0.55rem;
+  object-fit: contain;
+}
+
 .links { margin: 0.75rem 0 0; }
 section { margin: 1.75rem 0; }
 .months { columns: 12rem; padding-left: 1.4rem; }

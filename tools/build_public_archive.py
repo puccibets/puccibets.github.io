@@ -6,6 +6,7 @@ from datetime import datetime, timedelta, timezone
 from html import escape
 import calendar
 import json
+from mimetypes import guess_type
 import os
 from pathlib import Path
 import re
@@ -49,24 +50,43 @@ def web_url(value):
     return None
 
 
-def media_urls(raw, path):
-    urls = []
+def media_kind(url, local=None):
+    if local:
+        with local.open("rb") as image:
+            header = image.read(32)
+        if (header.startswith((b"\xff\xd8\xff", b"\x89PNG\r\n\x1a\n", b"GIF87a", b"GIF89a"))
+                or (header.startswith(b"RIFF") and header[8:12] == b"WEBP")):
+            return "image"
+        if header[4:8] == b"ftyp":
+            return "image" if header[8:12] in {b"avif", b"avis"} else "video"
+        if header.startswith(b"\x1a\x45\xdf\xa3"):
+            return "video"
+    mime, _ = guess_type(urlsplit(url).path)
+    category = mime.partition("/")[0] if mime else ""
+    return category if category in {"image", "video"} else "file"
+
+
+def media_items(raw, path):
+    items = {}
     for field in ("images", "videos"):
         for value in raw.get(field) or []:
             if web_url(value):
-                urls.append(value)
+                items[value] = media_kind(value)
             elif isinstance(value, str):
                 local = (path.parent / value).resolve()
                 if local.is_relative_to(ROOT / "tweet_archive") and local.is_file():
-                    urls.append("/" + quote(local.relative_to(ROOT).as_posix()))
+                    url = "/" + quote(local.relative_to(ROOT).as_posix())
+                    items[url] = media_kind(url, local)
     for media in raw.get("mediaSources") or raw.get("media") or []:
         if isinstance(media, dict):
             candidates = [media.get("url")]
             candidates.extend(variant.get("url") for variant in media.get("variants", []) if isinstance(variant, dict))
         else:
             candidates = [media]
-        urls.extend(url for item in candidates if (url := web_url(item)))
-    return list(dict.fromkeys(urls))
+        for item in candidates:
+            if url := web_url(item):
+                items.setdefault(url, media_kind(url))
+    return items
 
 
 def normalize(path):
@@ -106,6 +126,7 @@ def normalize(path):
         else:
             kind = "unknown" if conflict else "original"
     fragment = "capture-" + quote(source, safe=URI_SAFE)
+    attachments = media_items(raw, path)
     return {
         "id": id_,
         "author": raw.get("authorName") or raw.get("author") or handle or "Unknown author",
@@ -124,7 +145,8 @@ def normalize(path):
         "reply_to": reply,
         "quote_id": quoted,
         "conversation_id": conversation,
-        "media": media_urls(raw, path),
+        "media": list(attachments),
+        "media_types": attachments,
         "likes": raw.get("likes", raw.get("likeCount")),
         "retweets": raw.get("retweets", raw.get("retweetCount")),
         "possibly_truncated": raw.get("possiblyTruncated"),
@@ -186,6 +208,24 @@ def page(site, title, route, body, structured=None, script=False):
 """
 
 
+def media_gallery(items):
+    if not items:
+        return ""
+    attachments = []
+    for index, (url, kind) in enumerate(items.items(), 1):
+        src = escape(url)
+        label = f"Open attachment {index}"
+        if kind == "image":
+            content = (f'<a href="{src}"><img src="{src}" alt="Archived image {index}" '
+                       'loading="lazy" decoding="async"></a>')
+        elif kind == "video":
+            content = f'<video src="{src}" controls playsinline preload="none"></video>{link(url, label)}'
+        else:
+            content = link(url, label)
+        attachments.append(f'<div class="attachment">{content}</div>')
+    return f'<div class="archive-media">{"".join(attachments)}</div>'
+
+
 def article(row, known_ids, detail=False, primary=False):
     author = row["author"] + (f" @{row['handle']}" if row["handle"] else "")
     heading = escape(author) if detail else link(row["capture_url"], author)
@@ -206,9 +246,9 @@ def article(row, known_ids, detail=False, primary=False):
             links.append(link(target_url, f"{label} {target}"))
     if detail:
         links.append(link(row["source_json"], "Source JSON"))
-        links.extend(link(url, f"Media {i}") for i, url in enumerate(row["media"], 1))
     return (f'<article{attributes}><h2>{heading}</h2><p class="meta">{post_date}{capture_date}</p>'
-            f'<div class="tweet-text">{text}</div><p class="links">{" · ".join(links)}</p></article>')
+            f'<div class="tweet-text">{text}</div>{media_gallery(row["media_types"])}'
+            f'<p class="links">{" · ".join(links)}</p></article>')
 
 
 def search_form(months):
